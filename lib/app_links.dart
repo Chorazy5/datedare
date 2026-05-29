@@ -2,11 +2,8 @@
 class AppLinks {
   AppLinks._();
 
-  /// URL polityki prywatności hostowanej na GitHub Pages.
-  ///
-  /// TODO(pages): po włączeniu GitHub Pages (checklist B2) podmień
-  /// `USERNAME` i `REPO` na swoje. Format:
-  ///   https://USERNAME.github.io/REPO/privacy-policy.html
+  /// URL polityki prywatności hostowanej na GitHub Pages
+  /// (repo Chorazy5/datedare, katalog /docs).
   static const String privacyPolicyUrl =
-      'https://USERNAME.github.io/REPO/privacy-policy.html';
+      'https://chorazy5.github.io/datedare/privacy-policy.html';
 }
