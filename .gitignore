@@ -51,3 +51,6 @@ key.properties
 
 # Lokalna konfiguracja narzędzi (nie część aplikacji)
 .claude/
+
+# Robocze notatki (nie do publicznego repo)
+pytania_z_imionami.txt
