@@ -1,0 +1,12 @@
+Chcemy przygotować prostą tekstową aplikację mobilną (na iOS oraz Androida), która będzie służyła parom chcącym się zabawić. Podstawowe założenia:
+- podział na grę na pierwszej randce, np. trzeciej randce i dla doświadczonych par. Progi do doprecyzowania, liczę na twoją inwencję.
+- proste założenia - naprzemienne wykonywanie zadań. Jeśli ktoś zadanie wykona, dostaje punkt. Jeśli zadanie wykona źle, punkt dostaje przeciwnik. Jeśli ktoś zadania nie chce wykonać, przeciwnik dostaje 2 punkty.
+- cała gra ma trwać około godziny
+- Na początku gry obie strony podają swoją płeć, imię oraz fantazję/zadanie do wykonania dla osoby, która przegra grę.
+- Gra na pierwszej randce powinna mieć zadania dość łatwe i lekkie, takie na zapoznanie się, delikatne i swobodne zbliżenie
+- Dalsze warianty powinny mieć sprośne zadania.
+- Gra powinna mieć jakąś tam pulę zadań, które są losowane. Musisz przygotować treść tych zadań, bo nie chce mi się ich wymyślać.
+- monetyzacja za pomocą reklam. Na ten moment odpuszczamy płatny dostęp.
+- Chcę tę aplikację przygotować i opublikowac najszybciej jak to możliwe. Celem jest szybkie przejście procesu, nauczenie się jak to wygląda, z czym to się je. Jeśli po drodze wpadną jakieś pieniądze z reklam, to dobrze, a jeśli nie, to nie, trudno, nie to jest celem tej aplikacji.
+
+Moje wątpliwości - jak sklepy Google i Apple podchodzą do gier o takiej tematyce? Czy będą problemy z publikacją aplikacji na sklepie.

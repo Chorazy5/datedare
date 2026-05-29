@@ -1,0 +1,223 @@
+import 'package:flutter/material.dart';
+
+import '../l10n/app_localizations.dart';
+import '../models/gender.dart';
+import '../models/player.dart';
+import 'level_select_screen.dart';
+
+/// Setup sekwencyjny: najpierw dane wpisuje Gracz 1, potem (po przekazaniu
+/// telefonu) Gracz 2 — dzięki temu nikt nie podejrzy sekretnego życzenia
+/// drugiej osoby.
+class SetupScreen extends StatefulWidget {
+  const SetupScreen({super.key});
+
+  @override
+  State<SetupScreen> createState() => _SetupScreenState();
+}
+
+/// Kroki kreatora.
+enum _Step { player1, handoff, player2 }
+
+class _SetupScreenState extends State<SetupScreen> {
+  _Step _step = _Step.player1;
+
+  // Dane Gracza 1 zachowane między krokami.
+  late Player _player1;
+
+  void _onPlayer1Done(Player player) {
+    setState(() {
+      _player1 = player;
+      _step = _Step.handoff;
+    });
+  }
+
+  void _onHandoffDone() {
+    setState(() => _step = _Step.player2);
+  }
+
+  void _onPlayer2Done(Player player2) {
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => LevelSelectScreen(players: [_player1, player2]),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    return Scaffold(
+      appBar: AppBar(title: Text(l10n.setupTitle)),
+      body: SafeArea(
+        child: switch (_step) {
+          _Step.player1 => _PlayerForm(
+              key: const ValueKey('player1'),
+              heading: l10n.player1Heading,
+              submitLabel: l10n.continueButton,
+              onSubmit: _onPlayer1Done,
+            ),
+          _Step.handoff => _HandoffView(
+              previousPlayerName: _player1.name,
+              onContinue: _onHandoffDone,
+            ),
+          _Step.player2 => _PlayerForm(
+              key: const ValueKey('player2'),
+              heading: l10n.player2Heading,
+              submitLabel: l10n.startGameButton,
+              onSubmit: _onPlayer2Done,
+            ),
+        },
+      ),
+    );
+  }
+}
+
+/// Ekran przekazania telefonu między graczami.
+class _HandoffView extends StatelessWidget {
+  final String previousPlayerName;
+  final VoidCallback onContinue;
+
+  const _HandoffView({
+    required this.previousPlayerName,
+    required this.onContinue,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    return Padding(
+      padding: const EdgeInsets.all(24),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          const Icon(Icons.phonelink_ring, size: 80, color: Colors.deepPurple),
+          const SizedBox(height: 24),
+          Text(
+            l10n.handoffTitle,
+            style: Theme.of(context).textTheme.headlineSmall,
+            textAlign: TextAlign.center,
+          ),
+          const SizedBox(height: 12),
+          Text(
+            l10n.handoffBody(previousPlayerName),
+            style: Theme.of(context).textTheme.bodyLarge,
+            textAlign: TextAlign.center,
+          ),
+          const SizedBox(height: 32),
+          FilledButton.icon(
+            icon: const Icon(Icons.arrow_forward),
+            label: Text(l10n.handoffButton),
+            style: FilledButton.styleFrom(
+              minimumSize: const Size.fromHeight(48),
+            ),
+            onPressed: onContinue,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Formularz jednego gracza: imię + płeć K/M + sekretne życzenie.
+class _PlayerForm extends StatefulWidget {
+  final String heading;
+  final String submitLabel;
+  final ValueChanged<Player> onSubmit;
+
+  const _PlayerForm({
+    super.key,
+    required this.heading,
+    required this.submitLabel,
+    required this.onSubmit,
+  });
+
+  @override
+  State<_PlayerForm> createState() => _PlayerFormState();
+}
+
+class _PlayerFormState extends State<_PlayerForm> {
+  final _name = TextEditingController();
+  final _fantasy = TextEditingController();
+  Gender? _gender;
+
+  @override
+  void initState() {
+    super.initState();
+    _name.addListener(_refresh);
+    _fantasy.addListener(_refresh);
+  }
+
+  void _refresh() => setState(() {});
+
+  @override
+  void dispose() {
+    _name.dispose();
+    _fantasy.dispose();
+    super.dispose();
+  }
+
+  bool get _isComplete =>
+      _name.text.trim().isNotEmpty &&
+      _gender != null &&
+      _fantasy.text.trim().isNotEmpty;
+
+  void _submit() {
+    widget.onSubmit(
+      Player(
+        name: _name.text.trim(),
+        gender: _gender!,
+        fantasy: _fantasy.text.trim(),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        Text(widget.heading, style: Theme.of(context).textTheme.titleLarge),
+        const SizedBox(height: 16),
+        TextField(
+          controller: _name,
+          decoration: InputDecoration(
+            labelText: l10n.nameLabel,
+            border: const OutlineInputBorder(),
+          ),
+          textCapitalization: TextCapitalization.words,
+        ),
+        const SizedBox(height: 16),
+        SegmentedButton<Gender>(
+          segments: [
+            ButtonSegment(value: Gender.female, label: Text(l10n.genderFemale)),
+            ButtonSegment(value: Gender.male, label: Text(l10n.genderMale)),
+          ],
+          selected: _gender == null ? const {} : {_gender!},
+          emptySelectionAllowed: true,
+          onSelectionChanged: (sel) {
+            if (sel.isNotEmpty) setState(() => _gender = sel.first);
+          },
+        ),
+        const SizedBox(height: 16),
+        TextField(
+          controller: _fantasy,
+          decoration: InputDecoration(
+            labelText: l10n.fantasyLabel,
+            helperText: l10n.fantasyPrivacyHint,
+            helperMaxLines: 2,
+            border: const OutlineInputBorder(),
+          ),
+          textCapitalization: TextCapitalization.sentences,
+          minLines: 1,
+          maxLines: 3,
+        ),
+        const SizedBox(height: 24),
+        FilledButton(
+          onPressed: _isComplete ? _submit : null,
+          child: Text(widget.submitLabel),
+        ),
+      ],
+    );
+  }
+}

@@ -1,0 +1,170 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Polish (`pl`).
+class AppLocalizationsPl extends AppLocalizations {
+  AppLocalizationsPl([String locale = 'pl']) : super(locale);
+
+  @override
+  String get appTitle => 'DateDare';
+
+  @override
+  String get homeTagline => 'Gra dla par';
+
+  @override
+  String get newGameButton => 'Nowa gra';
+
+  @override
+  String get settingsTitle => 'Ustawienia';
+
+  @override
+  String get languageSectionLabel => 'Język';
+
+  @override
+  String get languagePolish => 'Polski';
+
+  @override
+  String get languageEnglish => 'Angielski';
+
+  @override
+  String get setupTitle => 'Gracze';
+
+  @override
+  String get player1Heading => 'Gracz 1';
+
+  @override
+  String get player2Heading => 'Gracz 2';
+
+  @override
+  String get nameLabel => 'Imię';
+
+  @override
+  String get fantasyLabel => 'Twoje sekretne życzenie';
+
+  @override
+  String get fantasyPrivacyHint =>
+      'Druga osoba tego nie zobaczy — wpisz śmiało. 😉';
+
+  @override
+  String get genderFemale => 'Kobieta';
+
+  @override
+  String get genderMale => 'Mężczyzna';
+
+  @override
+  String get continueButton => 'Dalej';
+
+  @override
+  String get startGameButton => 'Zaczynamy';
+
+  @override
+  String get handoffTitle => 'Przekaż telefon';
+
+  @override
+  String handoffBody(String name) {
+    return 'Teraz drugą osobę prosimy o wpisanie swoich danych. $name — nie podglądaj! 🙈';
+  }
+
+  @override
+  String get handoffButton => 'Przekazuję telefon';
+
+  @override
+  String get levelSelectTitle => 'Wybierz poziom';
+
+  @override
+  String get levelWarmupName => 'Na rozgrzewkę 🙂';
+
+  @override
+  String get levelWarmupSubtitle => 'Świetne na pierwszą randkę';
+
+  @override
+  String get levelHotName => 'Robi się gorąco 🔥';
+
+  @override
+  String get levelHotSubtitle => 'Gdy już się znacie';
+
+  @override
+  String get levelWildName => 'Bez zahamowań 🌶️';
+
+  @override
+  String get levelWildSubtitle => 'Dla odważnych par';
+
+  @override
+  String taskCounter(int current, int total) {
+    return 'Zadanie $current/$total';
+  }
+
+  @override
+  String turnLabel(String name) {
+    return 'Tura: $name';
+  }
+
+  @override
+  String get resultSuccess => 'Wykonane ✓';
+
+  @override
+  String get resultFail => 'Niewykonane ✗';
+
+  @override
+  String get resultRefuse => 'Odmowa';
+
+  @override
+  String scoreLabel(String name, int score) {
+    return '$name: $score pkt';
+  }
+
+  @override
+  String get noTaskAvailable => 'Brak zadań dla tej konfiguracji.';
+
+  @override
+  String get gameEndTitle => 'Koniec gry';
+
+  @override
+  String winnerAnnounce(String name) {
+    return 'Wygrywa $name! 🎉';
+  }
+
+  @override
+  String get drawAnnounce => 'Remis! 🤝';
+
+  @override
+  String loserFantasyReminder(String loser, String winner, String fantasy) {
+    return '$loser ma mniej punktów i spełnia sekretne życzenie zwycięzcy ($winner): $fantasy';
+  }
+
+  @override
+  String get drawFantasyReminder =>
+      'Remis — spełnijcie swoje sekretne życzenia nawzajem. 😏';
+
+  @override
+  String get playAgainButton => 'Zagraj ponownie';
+
+  @override
+  String get backHomeButton => 'Powrót do menu';
+
+  @override
+  String get ageGateTitle => 'Treści dla dorosłych (18+)';
+
+  @override
+  String get ageGateBody =>
+      'DateDare to gra dla par o charakterze sugestywnym, przeznaczona wyłącznie dla osób pełnoletnich. Wchodząc, potwierdzasz, że masz ukończone 18 lat.';
+
+  @override
+  String get ageGateConfirm => 'Mam ukończone 18 lat — wejdź';
+
+  @override
+  String get ageGateExit => 'Wyjdź';
+
+  @override
+  String get privacyPolicyLabel => 'Polityka prywatności';
+
+  @override
+  String get privacyPolicySectionLabel => 'Informacje';
+
+  @override
+  String get privacyPolicyOpenError =>
+      'Nie udało się otworzyć polityki prywatności.';
+}

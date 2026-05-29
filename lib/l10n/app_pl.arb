@@ -1,0 +1,93 @@
+{
+  "@@locale": "pl",
+  "appTitle": "DateDare",
+
+  "homeTagline": "Gra dla par",
+  "newGameButton": "Nowa gra",
+
+  "settingsTitle": "Ustawienia",
+  "languageSectionLabel": "Język",
+  "languagePolish": "Polski",
+  "languageEnglish": "Angielski",
+
+  "setupTitle": "Gracze",
+  "player1Heading": "Gracz 1",
+  "player2Heading": "Gracz 2",
+  "nameLabel": "Imię",
+  "fantasyLabel": "Twoje sekretne życzenie",
+  "fantasyPrivacyHint": "Druga osoba tego nie zobaczy — wpisz śmiało. 😉",
+  "genderFemale": "Kobieta",
+  "genderMale": "Mężczyzna",
+  "continueButton": "Dalej",
+  "startGameButton": "Zaczynamy",
+
+  "handoffTitle": "Przekaż telefon",
+  "handoffBody": "Teraz drugą osobę prosimy o wpisanie swoich danych. {name} — nie podglądaj! 🙈",
+  "@handoffBody": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "handoffButton": "Przekazuję telefon",
+
+  "levelSelectTitle": "Wybierz poziom",
+  "levelWarmupName": "Na rozgrzewkę 🙂",
+  "levelWarmupSubtitle": "Świetne na pierwszą randkę",
+  "levelHotName": "Robi się gorąco 🔥",
+  "levelHotSubtitle": "Gdy już się znacie",
+  "levelWildName": "Bez zahamowań 🌶️",
+  "levelWildSubtitle": "Dla odważnych par",
+
+  "taskCounter": "Zadanie {current}/{total}",
+  "@taskCounter": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "turnLabel": "Tura: {name}",
+  "@turnLabel": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "resultSuccess": "Wykonane ✓",
+  "resultFail": "Niewykonane ✗",
+  "resultRefuse": "Odmowa",
+  "scoreLabel": "{name}: {score} pkt",
+  "@scoreLabel": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "score": { "type": "int" }
+    }
+  },
+  "noTaskAvailable": "Brak zadań dla tej konfiguracji.",
+
+  "gameEndTitle": "Koniec gry",
+  "winnerAnnounce": "Wygrywa {name}! 🎉",
+  "@winnerAnnounce": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "drawAnnounce": "Remis! 🤝",
+  "loserFantasyReminder": "{loser} ma mniej punktów i spełnia sekretne życzenie zwycięzcy ({winner}): {fantasy}",
+  "@loserFantasyReminder": {
+    "placeholders": {
+      "loser": { "type": "String" },
+      "winner": { "type": "String" },
+      "fantasy": { "type": "String" }
+    }
+  },
+  "drawFantasyReminder": "Remis — spełnijcie swoje sekretne życzenia nawzajem. 😏",
+  "playAgainButton": "Zagraj ponownie",
+  "backHomeButton": "Powrót do menu",
+
+  "ageGateTitle": "Treści dla dorosłych (18+)",
+  "ageGateBody": "DateDare to gra dla par o charakterze sugestywnym, przeznaczona wyłącznie dla osób pełnoletnich. Wchodząc, potwierdzasz, że masz ukończone 18 lat.",
+  "ageGateConfirm": "Mam ukończone 18 lat — wejdź",
+  "ageGateExit": "Wyjdź",
+  "privacyPolicyLabel": "Polityka prywatności",
+  "privacyPolicySectionLabel": "Informacje",
+  "privacyPolicyOpenError": "Nie udało się otworzyć polityki prywatności."
+}
