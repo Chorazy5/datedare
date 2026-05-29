@@ -21,11 +21,11 @@ class AdConfig {
   static const String _testInterstitial =
       'ca-app-pub-3940256099942544/1033173712';
 
-  // --- Produkcyjne ID (PLACEHOLDER — wklej po założeniu konta AdMob) ---
-  // TODO(admob): zastąp prawdziwymi ID jednostek z konsoli AdMob.
-  static const String _prodBanner = 'ca-app-pub-0000000000000000/0000000000';
+  // --- Produkcyjne ID (konto AdMob: aplikacja DateDare) ---
+  static const String _prodBanner =
+      'ca-app-pub-9193687733307018/5221799443';
   static const String _prodInterstitial =
-      'ca-app-pub-0000000000000000/0000000000';
+      'ca-app-pub-9193687733307018/1885189664';
 
   /// ID jednostki banera używane w aplikacji.
   static String get bannerAdUnitId => useTestAds ? _testBanner : _prodBanner;

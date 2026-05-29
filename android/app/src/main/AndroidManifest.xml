@@ -25,11 +25,11 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-        <!-- TESTOWY AdMob App ID. Po założeniu konta AdMob (checklist B1)
-             podmień na produkcyjny App ID — razem z unit IDs w lib/ad_config.dart. -->
+        <!-- Produkcyjny AdMob App ID (konto: aplikacja DateDare).
+             Musi pasować do unit IDs w lib/ad_config.dart. -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713"/>
+            android:value="ca-app-pub-9193687733307018~6921893926"/>
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data
