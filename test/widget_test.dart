@@ -4,12 +4,19 @@ import 'package:datedare/services/settings_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Buduje aplikację z już zaakceptowanym gate'em 18+ (większość testów
-/// dotyczy ekranów za gate'em).
 Future<DateDareApp> _buildApp() async {
-  SharedPreferences.setMockInitialValues({'adult_accepted': true});
+  SharedPreferences.setMockInitialValues({});
   final settings = await SettingsService.create();
   return DateDareApp(settings: settings);
+}
+
+/// Buduje aplikację i przechodzi przez bramę 18+ (pokazuje się przy każdym
+/// starcie — nie jest utrwalana). Większość testów dotyczy ekranów za gate'em.
+Future<void> _pumpHome(WidgetTester tester) async {
+  await tester.pumpWidget(await _buildApp());
+  await tester.pumpAndSettle();
+  await tester.tap(find.text('Mam ukończone 18 lat — wejdź'));
+  await tester.pumpAndSettle();
 }
 
 void main() {
@@ -34,8 +41,7 @@ void main() {
   });
 
   testWidgets('Home pokazuje tytuł i przycisk Nowa gra', (tester) async {
-    await tester.pumpWidget(await _buildApp());
-    await tester.pumpAndSettle();
+    await _pumpHome(tester);
 
     expect(find.text('DateDare'), findsWidgets);
     expect(find.text('Nowa gra'), findsOneWidget);
@@ -44,8 +50,7 @@ void main() {
   testWidgets('Setup jest sekwencyjny: najpierw Gracz 1, potem przekazanie', (
     tester,
   ) async {
-    await tester.pumpWidget(await _buildApp());
-    await tester.pumpAndSettle();
+    await _pumpHome(tester);
 
     await tester.tap(find.text('Nowa gra'));
     await tester.pumpAndSettle();
@@ -76,8 +81,7 @@ void main() {
   });
 
   testWidgets('Przełącznik języka zmienia UI na angielski', (tester) async {
-    await tester.pumpWidget(await _buildApp());
-    await tester.pumpAndSettle();
+    await _pumpHome(tester);
 
     // Domyślnie polski.
     expect(find.text('Nowa gra'), findsOneWidget);

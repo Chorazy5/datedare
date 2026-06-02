@@ -13,11 +13,15 @@ class AppBackground extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    // SizedBox.expand wymusza wypełnienie całego `body` (na niektórych
+    // urządzeniach body bywa luźne w szerokości — bez tego gradient i treść
+    // zwężają się do szerokości zawartości). Przekazuje też ciasne
+    // ograniczenia w dół, więc treść również wypełnia ekran.
+    return DecoratedBox(
       decoration: BoxDecoration(
         gradient: AppPalette.of(context).backgroundGradient,
       ),
-      child: child,
+      child: SizedBox.expand(child: child),
     );
   }
 }

@@ -34,10 +34,10 @@ class HomeScreen extends StatelessWidget {
           child: ScrollSafeColumn(
             padding: const EdgeInsets.all(24),
             children: [
-              Icon(
-                Icons.favorite,
-                size: 80,
-                color: Theme.of(context).colorScheme.primary,
+              Image.asset(
+                'assets/icon/icon_foreground.png',
+                width: 160,
+                height: 160,
               ),
               const SizedBox(height: 24),
               Text(

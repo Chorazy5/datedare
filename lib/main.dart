@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import 'l10n/app_localizations.dart';
 import 'screens/age_gate_screen.dart';
 import 'screens/home_screen.dart';
+import 'screens/splash_screen.dart';
 import 'services/consent_service.dart';
 import 'services/interstitial_ad_service.dart';
 import 'services/settings_service.dart';
@@ -13,11 +14,50 @@ import 'theme/app_theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  // Zgoda UMP (EOG/RODO) PRZED inicjalizacją reklam.
-  await ConsentService.gatherConsent();
-  MobileAds.instance.initialize();
-  final settings = await SettingsService.create();
-  runApp(DateDareApp(settings: settings));
+  // Od razu uruchamiamy UI z czystym splashem Flutter; inicjalizacja
+  // (zgoda UMP, reklamy, ustawienia) biegnie w tle — dzięki temu systemowy
+  // splash Androida 12+ (ikona w kółku) jest tylko mignięciem.
+  runApp(const DateDareBootstrap());
+}
+
+/// Pokazuje czysty splash, dopóki nie skończy się inicjalizacja, potem
+/// przełącza na właściwą aplikację.
+class DateDareBootstrap extends StatefulWidget {
+  const DateDareBootstrap({super.key});
+
+  @override
+  State<DateDareBootstrap> createState() => _DateDareBootstrapState();
+}
+
+class _DateDareBootstrapState extends State<DateDareBootstrap> {
+  SettingsService? _settings;
+
+  @override
+  void initState() {
+    super.initState();
+    _init();
+  }
+
+  Future<void> _init() async {
+    // Zgoda UMP (EOG/RODO) PRZED inicjalizacją reklam.
+    await ConsentService.gatherConsent();
+    MobileAds.instance.initialize();
+    final settings = await SettingsService.create();
+    if (mounted) setState(() => _settings = settings);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final settings = _settings;
+    if (settings == null) {
+      return MaterialApp(
+        debugShowCheckedModeBanner: false,
+        theme: AppTheme.build(),
+        home: const SplashScreen(),
+      );
+    }
+    return DateDareApp(settings: settings);
+  }
 }
 
 class DateDareApp extends StatelessWidget {

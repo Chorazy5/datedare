@@ -8,18 +8,18 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// przebudowują aplikację (routing gate ↔ Home w `main.dart`).
 class SettingsService extends ChangeNotifier {
   static const _kLanguage = 'language_code';
-  static const _kAdultAccepted = 'adult_accepted';
 
   /// Domyślny język aplikacji, gdy nic nie zapisano.
   static const defaultLanguage = 'pl';
 
   final SharedPreferences _prefs;
   Locale _locale;
-  bool _adultAccepted;
+  // Akceptacja 18+ NIE jest utrwalana — gate pojawia się przy każdym
+  // uruchomieniu aplikacji (treści dla dorosłych).
+  bool _adultAccepted = false;
 
   SettingsService(this._prefs)
-    : _locale = Locale(_prefs.getString(_kLanguage) ?? defaultLanguage),
-      _adultAccepted = _prefs.getBool(_kAdultAccepted) ?? false;
+    : _locale = Locale(_prefs.getString(_kLanguage) ?? defaultLanguage);
 
   /// Tworzy serwis na bazie domyślnych SharedPreferences.
   static Future<SettingsService> create() async {
@@ -40,11 +40,11 @@ class SettingsService extends ChangeNotifier {
   /// Czy użytkownik potwierdził ukończone 18 lat (gate egzekwowany na starcie).
   bool get adultAccepted => _adultAccepted;
 
-  /// Zapisuje akceptację 18+: prefs + powiadomienie nasłuchujących, dzięki
-  /// czemu `main.dart` automatycznie przełącza AgeGate → Home.
-  Future<void> setAdultAccepted(bool value) async {
+  /// Zapisuje akceptację 18+ na czas sesji (bez utrwalania), powiadamiając
+  /// nasłuchujących — `main.dart` przełącza AgeGate → Home. Po restarcie apki
+  /// stan wraca do `false`, więc gate pokazuje się ponownie.
+  void setAdultAccepted(bool value) {
     if (value == _adultAccepted) return;
-    await _prefs.setBool(_kAdultAccepted, value);
     _adultAccepted = value;
     notifyListeners();
   }

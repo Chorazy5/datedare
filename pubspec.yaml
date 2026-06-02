@@ -69,14 +69,13 @@ flutter_launcher_icons:
   adaptive_icon_background: "assets/icon/icon_background.png"
   adaptive_icon_foreground: "assets/icon/icon_foreground.png"
 
-# Konfiguracja ekranu powitalnego (splash). Android 12+ wymusza jednolite tlo
-# + centralny glyf, wiec kolor = najciemniejszy Dusk, obraz = monogram „DD".
+# Splash systemowy = samo ciemne tlo Dusk (bez obrazka). Android 12+ maskuje
+# ikone w kolko, wiec czyste logo pokazujemy w aplikacji (SplashScreen we
+# Flutterze), a natywny splash ma byc tylko krotkim, ciemnym mignieciem.
 flutter_native_splash:
   color: "#0E0A1F"
-  image: assets/icon/icon_foreground.png
   android_12:
     color: "#0E0A1F"
-    image: assets/icon/icon_foreground.png
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
