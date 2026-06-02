@@ -9,17 +9,22 @@ import 'package:datedare/models/gender.dart';
 import 'package:datedare/models/game_level.dart';
 import 'package:datedare/models/task.dart';
 
-// Przykładowe imiona dobierane do ograniczeń płci zadania.
+// Przykładowe imię wykonawcy dobierane do ograniczeń płci zadania.
+// Imię partnera nie jest już wstawiane do treści — zamiast niego używamy
+// zaimków odmienianych wg płci partnera (patrz Task.render).
 const _femaleActor = 'Ania';
 const _maleActor = 'Marek';
-const _femaleTarget = 'Kasia';
-const _maleTarget = 'Tomek';
 
 String _actorName(GenderFilter f) =>
     f == GenderFilter.male ? _maleActor : _femaleActor;
 
-String _targetName(GenderFilter f) =>
-    f == GenderFilter.female ? _femaleTarget : _maleTarget;
+// Do podglądu: wykonawca wg imienia (Ania = kobieta, Marek = mężczyzna).
+Gender _actorGender(GenderFilter f) =>
+    f == GenderFilter.male ? Gender.male : Gender.female;
+
+// Do podglądu: dla filtra „any” pokazujemy wariant z partnerem-mężczyzną.
+Gender _targetGender(GenderFilter f) =>
+    f == GenderFilter.female ? Gender.female : Gender.male;
 
 const _levelTitles = {
   Level.warmup: 'NA ROZGRZEWKĘ  🙂  (Świetne na pierwszą randkę)',
@@ -31,7 +36,7 @@ void main() {
   final buffer = StringBuffer();
   buffer.writeln('DateDare — wszystkie zadania (przykładowe imiona)');
   buffer.writeln('Wykonawca: $_femaleActor / $_maleActor   •   '
-      'Partner: $_femaleTarget / $_maleTarget');
+      'Partner: zaimki wg płci (tu: wariant męski, dla filtra „kobieta” — żeński)');
   buffer.writeln('=' * 70);
 
   for (final level in Level.values) {
@@ -47,8 +52,11 @@ void main() {
     var i = 1;
     for (final Task t in tasks) {
       final actor = _actorName(t.actorGender);
-      final target = _targetName(t.targetGender);
-      final line = t.render(actor: actor, target: target);
+      final line = t.render(
+        actor: actor,
+        actorGender: _actorGender(t.actorGender),
+        targetGender: _targetGender(t.targetGender),
+      );
       buffer.writeln('${i.toString().padLeft(2)}. [${t.id}] $line');
       i++;
     }

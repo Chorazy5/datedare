@@ -25,6 +25,44 @@ void main() {
         'Ala i jeszcze raz Ala dla Bob');
   });
 
+  test('podstawia zaimki partnera wg płci — męski', () {
+    final t = task(
+        '{actor}, pocałuj {go}, spójrz {mu} w {jego} oczy, zatańcz z {nim_n} '
+        'i zrób to dla {niego} — myśląc o {nim}.');
+    expect(
+      t.render(actor: 'Ala', targetGender: Gender.male),
+      'Ala, pocałuj go, spójrz mu w jego oczy, zatańcz z nim '
+      'i zrób to dla niego — myśląc o nim.',
+    );
+  });
+
+  test('podstawia zaimki partnera wg płci — żeński', () {
+    final t = task(
+        '{actor}, pocałuj {go}, spójrz {mu} w {jego} oczy, zatańcz z {nim_n} '
+        'i zrób to dla {niego} — myśląc o {nim}.');
+    expect(
+      t.render(actor: 'Ala', targetGender: Gender.female),
+      'Ala, pocałuj ją, spójrz jej w jej oczy, zatańcz z nią '
+      'i zrób to dla niej — myśląc o niej.',
+    );
+  });
+
+  test('odmienia formę czasownika wg płci wykonawcy {a|...}', () {
+    final t = task('{actor}, powiedz, co {a|chciałbyś|chciałabyś} zrobić.');
+    expect(t.render(actor: 'Ala', actorGender: Gender.male),
+        'Ala, powiedz, co chciałbyś zrobić.');
+    expect(t.render(actor: 'Ala', actorGender: Gender.female),
+        'Ala, powiedz, co chciałabyś zrobić.');
+  });
+
+  test('odmienia formę czasownika wg płci partnera {t|...}', () {
+    final t = task('{actor}, wspomnij chwilę, gdy {t|zrobił|zrobiła} wrażenie.');
+    expect(t.render(actor: 'Ala', targetGender: Gender.male),
+        'Ala, wspomnij chwilę, gdy zrobił wrażenie.');
+    expect(t.render(actor: 'Ala', targetGender: Gender.female),
+        'Ala, wspomnij chwilę, gdy zrobiła wrażenie.');
+  });
+
   test('matches respektuje pairing same/different', () {
     final same = Task(
       id: 's',

@@ -2,7 +2,7 @@
   {
     "id": "h_001",
     "level": "hot",
-    "text": "{actor}, pocałuj {target} w szyję i szeptaj coś miłego.",
+    "text": "{actor}, pocałuj {go} w szyję i szeptaj coś miłego.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -14,7 +14,7 @@
   {
     "id": "h_002",
     "level": "hot",
-    "text": "{actor}, opisz {target} swoją ulubioną fantazję na temat wspólnego wieczoru.",
+    "text": "{actor}, opisz {mu} swoją ulubioną fantazję na temat wspólnego wieczoru.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -26,7 +26,7 @@
   {
     "id": "h_003",
     "level": "hot",
-    "text": "{actor}, pocałuj {target} w miejsce, które wskaże palcem.",
+    "text": "{actor}, pocałuj {go} w miejsce, które wskaże palcem.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -38,7 +38,7 @@
   {
     "id": "h_004",
     "level": "hot",
-    "text": "{actor}, przejedź dłonią po plecach {target} i opisz, co czujesz.",
+    "text": "{actor}, przejedź dłonią po {jego} plecach i opisz, co czujesz.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -50,7 +50,7 @@
   {
     "id": "h_005",
     "level": "hot",
-    "text": "{actor}, wyszeptaj {target} na ucho najśmielszą rzecz, o jakiej dziś myślisz.",
+    "text": "{actor}, wyszeptaj {mu} na ucho najśmielszą rzecz, o jakiej dziś myślisz.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -62,7 +62,7 @@
   {
     "id": "h_006",
     "level": "hot",
-    "text": "{actor}, usiądź {target} na kolanach i popatrz mu/jej w oczy przez minutę.",
+    "text": "{actor}, usiądź {mu} na kolanach i popatrz {mu} w oczy przez minutę.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -74,7 +74,7 @@
   {
     "id": "h_007",
     "level": "hot",
-    "text": "{actor}, zrób {target} zmysłowy masaż karku przez minutę.",
+    "text": "{actor}, zrób {mu} zmysłowy masaż karku przez minutę.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -86,7 +86,7 @@
   {
     "id": "h_008",
     "level": "hot",
-    "text": "{actor}, zawiąż {target} oczy i przez minutę delikatnie muskaj jego/jej ramiona.",
+    "text": "{actor}, zawiąż {mu} oczy i przez minutę delikatnie muskaj {jego} ramiona.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -98,7 +98,7 @@
   {
     "id": "h_009",
     "level": "hot",
-    "text": "{actor}, opowiedz {target} o pierwszym razie, gdy poczuł(a)ś do niego/niej pożądanie.",
+    "text": "{actor}, opowiedz {mu} o pierwszym razie, gdy {a|poczułeś|poczułaś} do {niego} pożądanie.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -110,7 +110,7 @@
   {
     "id": "h_010",
     "level": "hot",
-    "text": "{actor}, zatańcz z {target} powoli i blisko, przytulając się policzkiem.",
+    "text": "{actor}, zatańcz z {nim_n} powoli i blisko, przytulając się policzkiem.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -122,7 +122,7 @@
   {
     "id": "h_011",
     "level": "hot",
-    "text": "{actor}, przejedź delikatnie palcem po ustach {target}, zanim go/ją pocałujesz.",
+    "text": "{actor}, przejedź delikatnie palcem po {jego} ustach, zanim {go} pocałujesz.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -134,7 +134,7 @@
   {
     "id": "h_012",
     "level": "hot",
-    "text": "{actor}, złóż serię delikatnych pocałunków wzdłuż linii szczęki {target}.",
+    "text": "{actor}, złóż serię delikatnych pocałunków wzdłuż linii {jego} szczęki.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -146,7 +146,7 @@
   {
     "id": "h_013",
     "level": "hot",
-    "text": "{actor}, przygryź lekko wargę, patrząc {target} w oczy, a potem go/ją pocałuj.",
+    "text": "{actor}, przygryź lekko wargę, patrząc {mu} w oczy, a potem {go} pocałuj.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -158,7 +158,7 @@
   {
     "id": "h_014",
     "level": "hot",
-    "text": "{actor}, wyszeptaj {target}, w które miejsce najbardziej chciał(a)byś teraz być całowany(a).",
+    "text": "{actor}, wyszeptaj {mu}, w które miejsce najbardziej {a|chciałbyś|chciałabyś} teraz być {a|całowany|całowana}.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -170,7 +170,7 @@
   {
     "id": "h_015",
     "level": "hot",
-    "text": "{actor}, powiedz {target}, którą część jej ciała uważasz za najbardziej kobiecą.",
+    "text": "{actor}, powiedz {mu}, którą część {jego} ciała uważasz za najbardziej kobiecą.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -182,7 +182,7 @@
   {
     "id": "h_016",
     "level": "hot",
-    "text": "{actor}, pocałuj {target} w odsłonięty, kobiecy kark.",
+    "text": "{actor}, pocałuj {go} w odsłonięty, kobiecy kark.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -194,7 +194,7 @@
   {
     "id": "h_017",
     "level": "hot",
-    "text": "{actor}, powiedz {target}, co w jej kobiecych kształtach działa na Ciebie najmocniej.",
+    "text": "{actor}, powiedz {mu}, co w {jego} kobiecych kształtach działa na Ciebie najmocniej.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -206,7 +206,7 @@
   {
     "id": "h_018",
     "level": "hot",
-    "text": "{actor}, musnij ustami kobiecy obojczyk {target}.",
+    "text": "{actor}, musnij ustami {jego} kobiecy obojczyk.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -218,7 +218,7 @@
   {
     "id": "h_019",
     "level": "hot",
-    "text": "{actor}, wyszeptaj {target}, jak bardzo kobieco na Ciebie działa.",
+    "text": "{actor}, wyszeptaj {mu}, jak bardzo kobieco na Ciebie działa.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -230,7 +230,7 @@
   {
     "id": "h_020",
     "level": "hot",
-    "text": "{actor}, powiedz {target}, co w jego męskiej sylwetce działa na Ciebie najmocniej.",
+    "text": "{actor}, powiedz {mu}, co w {jego} męskiej sylwetce działa na Ciebie najmocniej.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -242,7 +242,7 @@
   {
     "id": "h_021",
     "level": "hot",
-    "text": "{actor}, przejedź dłonią po męskiej klatce piersiowej {target} i opisz, co czujesz.",
+    "text": "{actor}, przejedź dłonią po {jego} męskiej klatce piersiowej i opisz, co czujesz.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -254,7 +254,7 @@
   {
     "id": "h_022",
     "level": "hot",
-    "text": "{actor}, powiedz {target}, co w jego męskości najbardziej Cię pociąga.",
+    "text": "{actor}, powiedz {mu}, co w {jego} męskości najbardziej Cię pociąga.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -266,7 +266,7 @@
   {
     "id": "h_023",
     "level": "hot",
-    "text": "{actor}, pocałuj {target} w męską szyję tuż przy uchu.",
+    "text": "{actor}, pocałuj {go} w męską szyję tuż przy uchu.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -278,7 +278,7 @@
   {
     "id": "h_024",
     "level": "hot",
-    "text": "{actor}, wyszeptaj {target}, jak bardzo męsko na Ciebie działa.",
+    "text": "{actor}, wyszeptaj {mu}, jak bardzo męsko na Ciebie działa.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -290,7 +290,7 @@
   {
     "id": "h_025",
     "level": "hot",
-    "text": "{actor}, jako kobieta poprowadź {target} w powolnym, zmysłowym tańcu.",
+    "text": "{actor}, poprowadź {go} w powolnym, zmysłowym tańcu.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -302,7 +302,7 @@
   {
     "id": "h_026",
     "level": "hot",
-    "text": "{actor}, jako kobieta usiądź {target} na kolanach i poruszaj się powoli przez 20 sekund.",
+    "text": "{actor}, usiądź {mu} na kolanach i poruszaj się powoli przez 20 sekund.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -314,7 +314,7 @@
   {
     "id": "h_027",
     "level": "hot",
-    "text": "{actor}, jako kobieta wyszeptaj {target} swoją najśmielszą zachciankę.",
+    "text": "{actor}, wyszeptaj {mu} swoją najśmielszą zachciankę.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -326,7 +326,7 @@
   {
     "id": "h_028",
     "level": "hot",
-    "text": "{actor}, jako kobieta poprowadź dłonie {target} tam, gdzie chcesz poczuć delikatny dotyk.",
+    "text": "{actor}, poprowadź {jego} dłonie tam, gdzie chcesz poczuć delikatny dotyk.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -338,7 +338,7 @@
   {
     "id": "h_029",
     "level": "hot",
-    "text": "{actor}, jako kobieta pocałuj {target} dokładnie tak, jak lubisz najbardziej.",
+    "text": "{actor}, pocałuj {go} dokładnie tak, jak lubisz najbardziej.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -350,7 +350,7 @@
   {
     "id": "h_030",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna przyciągnij {target} do siebie i pocałuj zdecydowanie.",
+    "text": "{actor}, przyciągnij {go} do siebie i pocałuj zdecydowanie.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -362,7 +362,7 @@
   {
     "id": "h_031",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna przyciągnij {target} za biodra blisko siebie i przytrzymaj chwilę.",
+    "text": "{actor}, przyciągnij {go} za biodra blisko siebie i przytrzymaj chwilę.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -374,7 +374,7 @@
   {
     "id": "h_032",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna wyszeptaj {target} na ucho, co chciał(a)byś dziś zrobić.",
+    "text": "{actor}, wyszeptaj {mu} na ucho, co {a|chciałbyś|chciałabyś} dziś zrobić.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -386,7 +386,7 @@
   {
     "id": "h_033",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna unieś delikatnie podbródek {target} i pocałuj zdecydowanie.",
+    "text": "{actor}, unieś delikatnie {jego} podbródek i pocałuj zdecydowanie.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -398,7 +398,7 @@
   {
     "id": "h_034",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna poprowadź {target} w zmysłowym, bliskim tańcu.",
+    "text": "{actor}, poprowadź {go} w zmysłowym, bliskim tańcu.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -410,7 +410,7 @@
   {
     "id": "h_035",
     "level": "hot",
-    "text": "{actor}, zdejmij jedną część garderoby według wyboru {target}.",
+    "text": "{actor}, zdejmij jedną część garderoby według {jego} wyboru.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -422,7 +422,7 @@
   {
     "id": "h_036",
     "level": "hot",
-    "text": "{actor}, daj {target} minutowy masaż w miejscu, które wskaże.",
+    "text": "{actor}, daj {mu} minutowy masaż w miejscu, które wskaże.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -434,7 +434,7 @@
   {
     "id": "h_037",
     "level": "hot",
-    "text": "{actor}, pocałuj {target} namiętnie przez 20 sekund.",
+    "text": "{actor}, pocałuj {go} namiętnie przez 20 sekund.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -446,7 +446,7 @@
   {
     "id": "h_038",
     "level": "hot",
-    "text": "{actor}, wyszeptaj {target} na ucho swoją najskrytszą fantazję — bez owijania w bawełnę.",
+    "text": "{actor}, wyszeptaj {mu} na ucho swoją najskrytszą fantazję — bez owijania w bawełnę.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -459,7 +459,7 @@
   {
     "id": "h_039",
     "level": "hot",
-    "text": "{actor}, usiądź {target} na kolanach i poruszaj się w jego/jej rytmie przez 20 sekund.",
+    "text": "{actor}, usiądź {mu} na kolanach i poruszaj się w {jego} rytmie przez 20 sekund.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -471,7 +471,7 @@
   {
     "id": "h_040",
     "level": "hot",
-    "text": "{actor}, przejedź ustami wzdłuż obojczyka {target}.",
+    "text": "{actor}, przejedź ustami wzdłuż {jego} obojczyka.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -483,7 +483,7 @@
   {
     "id": "h_041",
     "level": "hot",
-    "text": "{actor}, pozwól {target} zdjąć z Ciebie jedną wybraną część garderoby.",
+    "text": "{actor}, pozwól {mu} zdjąć z Ciebie jedną wybraną część garderoby.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -495,7 +495,7 @@
   {
     "id": "h_042",
     "level": "hot",
-    "text": "{actor}, opowiedz {target}, co najchętniej zrobił(a)byś z nim/nią, gdyby zgasło światło.",
+    "text": "{actor}, opowiedz {mu}, co najchętniej {a|zrobiłbyś|zrobiłabyś} z {nim_n}, gdyby zgasło światło.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -508,7 +508,7 @@
   {
     "id": "h_043",
     "level": "hot",
-    "text": "{actor}, zawiąż {target} oczy i przez 30 sekund prowadź jego/jej dłonie po swoim ciele.",
+    "text": "{actor}, zawiąż {mu} oczy i przez 30 sekund prowadź {jego} dłonie po swoim ciele.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -520,7 +520,7 @@
   {
     "id": "h_044",
     "level": "hot",
-    "text": "{actor}, całuj {target} powoli, schodząc od szyi aż po obojczyk.",
+    "text": "{actor}, całuj {go} powoli, schodząc od szyi aż po obojczyk.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -532,7 +532,7 @@
   {
     "id": "h_045",
     "level": "hot",
-    "text": "{actor}, przejedź czubkami palców wzdłuż kręgosłupa {target}, aż poczuje dreszcz.",
+    "text": "{actor}, przejedź czubkami palców wzdłuż {jego} kręgosłupa, aż poczuje dreszcz.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -544,7 +544,7 @@
   {
     "id": "h_046",
     "level": "hot",
-    "text": "{actor}, wyszeptaj {target}, w którym miejscu najbardziej chcesz teraz poczuć jego/jej dotyk.",
+    "text": "{actor}, wyszeptaj {mu}, w którym miejscu najbardziej chcesz teraz poczuć {jego} dotyk.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -557,7 +557,7 @@
   {
     "id": "h_047",
     "level": "hot",
-    "text": "{actor}, złóż długi, leniwy pocałunek tam, gdzie wskaże {target} — powyżej talii.",
+    "text": "{actor}, złóż długi, leniwy pocałunek tam, gdzie wskaże — powyżej talii.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -569,7 +569,7 @@
   {
     "id": "h_048",
     "level": "hot",
-    "text": "{actor}, opisz {target} ze szczegółami swój wymarzony, namiętny wieczór we dwoje.",
+    "text": "{actor}, opisz {mu} ze szczegółami swój wymarzony, namiętny wieczór we dwoje.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -582,7 +582,7 @@
   {
     "id": "h_049",
     "level": "hot",
-    "text": "{actor}, ucałuj {target} powoli w kobiece miejsce, które sama wskaże.",
+    "text": "{actor}, ucałuj {go} powoli w kobiece miejsce, które sama wskaże.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -594,7 +594,7 @@
   {
     "id": "h_050",
     "level": "hot",
-    "text": "{actor}, powiedz {target}, co zrobił(a)byś z jej kobiecym ciałem, gdyby zgasło światło.",
+    "text": "{actor}, powiedz {mu}, co {a|zrobiłbyś|zrobiłabyś} z {jego} kobiecym ciałem, gdyby zgasło światło.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -607,7 +607,7 @@
   {
     "id": "h_051",
     "level": "hot",
-    "text": "{actor}, musnij ustami kobiecą linię szyi i ramienia {target}.",
+    "text": "{actor}, musnij ustami kobiecą linię {jego} szyi i ramienia.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -619,7 +619,7 @@
   {
     "id": "h_052",
     "level": "hot",
-    "text": "{actor}, delikatnie przejedź dłonią wzdłuż kobiecych bioder {target}.",
+    "text": "{actor}, delikatnie przejedź dłonią wzdłuż {jego} kobiecych bioder.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -631,7 +631,7 @@
   {
     "id": "h_053",
     "level": "hot",
-    "text": "{actor}, wyszeptaj {target}, która kobieca część jej ciała najbardziej Cię dziś kusi.",
+    "text": "{actor}, wyszeptaj {mu}, która kobieca część {jego} ciała najbardziej Cię dziś kusi.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -644,7 +644,7 @@
   {
     "id": "h_054",
     "level": "hot",
-    "text": "{actor}, przejedź dłonią po męskiej klatce piersiowej {target} i opisz, co czujesz.",
+    "text": "{actor}, przejedź dłonią po {jego} męskiej klatce piersiowej i opisz, co czujesz.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -656,7 +656,7 @@
   {
     "id": "h_055",
     "level": "hot",
-    "text": "{actor}, powiedz {target}, co zrobił(a)byś z jego męskim ciałem po zgaszeniu światła.",
+    "text": "{actor}, powiedz {mu}, co {a|zrobiłbyś|zrobiłabyś} z {jego} męskim ciałem po zgaszeniu światła.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -669,7 +669,7 @@
   {
     "id": "h_056",
     "level": "hot",
-    "text": "{actor}, przejedź dłonią po męskich plecach {target} aż do linii bioder.",
+    "text": "{actor}, przejedź dłonią po {jego} męskich plecach aż do linii bioder.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -681,7 +681,7 @@
   {
     "id": "h_057",
     "level": "hot",
-    "text": "{actor}, pocałuj męski kark {target} i zejdź ustami tak nisko, jak Ci pozwoli.",
+    "text": "{actor}, pocałuj {jego} męski kark i zejdź ustami tak nisko, jak Ci pozwoli.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -693,7 +693,7 @@
   {
     "id": "h_058",
     "level": "hot",
-    "text": "{actor}, wyszeptaj {target}, która męska część jego ciała najbardziej Cię dziś kusi.",
+    "text": "{actor}, wyszeptaj {mu}, która męska część {jego} ciała najbardziej Cię dziś kusi.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -706,7 +706,7 @@
   {
     "id": "h_059",
     "level": "hot",
-    "text": "{actor}, jako kobieta przejmij inicjatywę i pokaż {target}, jak Cię rozpalić.",
+    "text": "{actor}, przejmij inicjatywę i pokaż {mu}, jak Cię rozpalić.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -718,7 +718,7 @@
   {
     "id": "h_060",
     "level": "hot",
-    "text": "{actor}, jako kobieta usiądź okrakiem na kolanach {target} i porusz powoli biodrami.",
+    "text": "{actor}, usiądź okrakiem na {jego} kolanach i porusz powoli biodrami.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -730,7 +730,7 @@
   {
     "id": "h_061",
     "level": "hot",
-    "text": "{actor}, jako kobieta poprowadź dłonie {target} po swoim ciele tam, gdzie chcesz.",
+    "text": "{actor}, poprowadź {jego} dłonie po swoim ciele tam, gdzie chcesz.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -742,7 +742,7 @@
   {
     "id": "h_062",
     "level": "hot",
-    "text": "{actor}, jako kobieta wyszeptaj {target} najodważniejszą rzecz, o jakiej marzysz.",
+    "text": "{actor}, wyszeptaj {mu} najodważniejszą rzecz, o jakiej marzysz.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -755,7 +755,7 @@
   {
     "id": "h_063",
     "level": "hot",
-    "text": "{actor}, jako kobieta zdejmij powoli jedną część garderoby, patrząc {target} w oczy.",
+    "text": "{actor}, zdejmij powoli jedną część garderoby, patrząc {mu} w oczy.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -767,7 +767,7 @@
   {
     "id": "h_064",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna unieś {target} i przenieś go/ją w inne miejsce w pokoju.",
+    "text": "{actor}, unieś {go} i przenieś {go} w inne miejsce w pokoju.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -779,7 +779,7 @@
   {
     "id": "h_065",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna przyciągnij {target} za biodra i przytrzymaj tuż przy sobie.",
+    "text": "{actor}, przyciągnij {go} za biodra i przytrzymaj tuż przy sobie.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -791,7 +791,7 @@
   {
     "id": "h_066",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna posadź {target} sobie na kolanach i przytul mocno.",
+    "text": "{actor}, posadź {go} sobie na kolanach i przytul mocno.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -803,7 +803,7 @@
   {
     "id": "h_067",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna wyszeptaj {target}, co chcesz dziś z nim/nią zrobić — bez ogródek.",
+    "text": "{actor}, wyszeptaj {mu}, co chcesz dziś z {nim_n} zrobić — bez ogródek.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -816,7 +816,7 @@
   {
     "id": "h_068",
     "level": "hot",
-    "text": "{actor}, jako mężczyzna zdejmij koszulę i pozwól {target} przejechać dłonią po Twojej skórze.",
+    "text": "{actor}, zdejmij koszulę i pozwól {mu} przejechać dłonią po Twojej skórze.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",

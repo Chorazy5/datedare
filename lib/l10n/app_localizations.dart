@@ -329,8 +329,14 @@ abstract class AppLocalizations {
   /// No description provided for @drawFantasyReminder.
   ///
   /// In pl, this message translates to:
-  /// **'Remis — spełnijcie swoje sekretne życzenia nawzajem. 😏'**
+  /// **'Remis — spełnijcie swoje sekretne życzenia nawzajem: 😏'**
   String get drawFantasyReminder;
+
+  /// No description provided for @playerWishLine.
+  ///
+  /// In pl, this message translates to:
+  /// **'Sekretne życzenie {name}: {fantasy}'**
+  String playerWishLine(String name, String fantasy);
 
   /// No description provided for @playAgainButton.
   ///

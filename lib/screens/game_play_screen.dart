@@ -63,6 +63,8 @@ class GamePlayScreen extends StatelessWidget {
                             : task.render(
                                 actor: actor.name,
                                 target: target.name,
+                                actorGender: actor.gender,
+                                targetGender: target.gender,
                               ),
                         textAlign: TextAlign.center,
                         style: Theme.of(context).textTheme.headlineSmall,

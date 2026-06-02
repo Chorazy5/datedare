@@ -79,7 +79,14 @@
       "fantasy": { "type": "String" }
     }
   },
-  "drawFantasyReminder": "A draw — grant each other's secret wishes. 😏",
+  "drawFantasyReminder": "A draw — grant each other's secret wishes: 😏",
+  "playerWishLine": "{name}'s secret wish: {fantasy}",
+  "@playerWishLine": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "fantasy": { "type": "String" }
+    }
+  },
   "playAgainButton": "Play again",
   "backHomeButton": "Back to menu",
 

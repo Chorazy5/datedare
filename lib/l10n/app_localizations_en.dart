@@ -137,7 +137,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get drawFantasyReminder =>
-      'A draw — grant each other\'s secret wishes. 😏';
+      'A draw — grant each other\'s secret wishes: 😏';
+
+  @override
+  String playerWishLine(String name, String fantasy) {
+    return '$name\'s secret wish: $fantasy';
+  }
 
   @override
   String get playAgainButton => 'Play again';

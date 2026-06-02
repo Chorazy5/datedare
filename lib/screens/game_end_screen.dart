@@ -32,9 +32,14 @@ class _GameEndScreenState extends State<GameEndScreen> {
 
     final headline =
         winner == null ? l10n.drawAnnounce : l10n.winnerAnnounce(winner.name);
-    // Przegrany spełnia sekretne życzenie ZWYCIĘZCY.
+    // Przy remisie nie ma przegranego — ujawniamy sekretne życzenia obojga,
+    // żeby mogli je spełnić nawzajem. Inaczej przegrany spełnia życzenie zwycięzcy.
     final fantasyLine = (winner == null || loser == null)
-        ? l10n.drawFantasyReminder
+        ? [
+            l10n.drawFantasyReminder,
+            for (final p in controller.players)
+              l10n.playerWishLine(p.name, p.fantasy),
+          ].join('\n\n')
         : l10n.loserFantasyReminder(loser.name, winner.name, winner.fantasy);
 
     return Scaffold(

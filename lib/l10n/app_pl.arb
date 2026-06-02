@@ -79,7 +79,14 @@
       "fantasy": { "type": "String" }
     }
   },
-  "drawFantasyReminder": "Remis — spełnijcie swoje sekretne życzenia nawzajem. 😏",
+  "drawFantasyReminder": "Remis — spełnijcie swoje sekretne życzenia nawzajem: 😏",
+  "playerWishLine": "Sekretne życzenie {name}: {fantasy}",
+  "@playerWishLine": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "fantasy": { "type": "String" }
+    }
+  },
   "playAgainButton": "Zagraj ponownie",
   "backHomeButton": "Powrót do menu",
 

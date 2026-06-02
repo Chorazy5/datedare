@@ -2,7 +2,7 @@
   {
     "id": "w_001",
     "level": "warmup",
-    "text": "{actor}, spójrz {target} głęboko w oczy przez 30 sekund bez śmiechu.",
+    "text": "{actor}, spójrz {mu} głęboko w oczy przez 30 sekund bez śmiechu.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -11,7 +11,7 @@
   {
     "id": "w_002",
     "level": "warmup",
-    "text": "{actor}, powiedz {target} najlepszy komplement, jaki przychodzi Ci do głowy.",
+    "text": "{actor}, powiedz {mu} najlepszy komplement, jaki przychodzi Ci do głowy.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -20,7 +20,7 @@
   {
     "id": "w_003",
     "level": "warmup",
-    "text": "{actor}, opowiedz {target} o chwili, w której zrobił(a) na Tobie najlepsze pierwsze wrażenie.",
+    "text": "{actor}, opowiedz {mu} o chwili, w której {t|zrobił|zrobiła} na Tobie najlepsze pierwsze wrażenie.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -29,7 +29,7 @@
   {
     "id": "w_004",
     "level": "warmup",
-    "text": "{actor}, delikatnie pogłaszcz {target} po dłoni i powiedz, co w niej lubisz.",
+    "text": "{actor}, delikatnie pogłaszcz {go} po dłoni i powiedz, co Ci się w tej dłoni podoba.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -38,7 +38,7 @@
   {
     "id": "w_005",
     "level": "warmup",
-    "text": "{actor}, naśladuj minę {target}, aż oboje się roześmiejecie.",
+    "text": "{actor}, naśladuj {jego} minę, aż oboje się roześmiejecie.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -47,7 +47,7 @@
   {
     "id": "w_006",
     "level": "warmup",
-    "text": "{actor}, zaśpiewaj {target} fragment piosenki, która Ci się z nim/nią kojarzy.",
+    "text": "{actor}, zaśpiewaj {mu} fragment piosenki, która Ci się z {nim_n} kojarzy.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -56,7 +56,7 @@
   {
     "id": "w_007",
     "level": "warmup",
-    "text": "{actor}, opisz {target} trzema słowami i wytłumacz dlaczego.",
+    "text": "{actor}, opisz {go} trzema słowami i wytłumacz dlaczego.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -65,7 +65,7 @@
   {
     "id": "w_008",
     "level": "warmup",
-    "text": "{actor}, weź {target} za rękę i poprowadź w krótkim tańcu bez muzyki.",
+    "text": "{actor}, weź {go} za rękę i poprowadź w krótkim tańcu bez muzyki.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -74,7 +74,7 @@
   {
     "id": "w_009",
     "level": "warmup",
-    "text": "{actor}, powiedz {target} szeptem na ucho coś, co Cię w nim/niej rozśmiesza.",
+    "text": "{actor}, powiedz {mu} szeptem na ucho coś, co Cię w {nim} rozśmiesza.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -83,7 +83,7 @@
   {
     "id": "w_010",
     "level": "warmup",
-    "text": "{actor}, przytul {target} tak długo, aż jedno z Was puści pierwsze.",
+    "text": "{actor}, przytul {go} tak długo, aż jedno z Was puści pierwsze.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -92,7 +92,7 @@
   {
     "id": "w_011",
     "level": "warmup",
-    "text": "{actor}, naśladuj sposób, w jaki śmieje się {target}.",
+    "text": "{actor}, naśladuj {jego} śmiech.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -101,7 +101,7 @@
   {
     "id": "w_012",
     "level": "warmup",
-    "text": "{actor}, przypomnij {target} Wasze ulubione wspólne wspomnienie.",
+    "text": "{actor}, przypomnij {mu} Wasze ulubione wspólne wspomnienie.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -110,7 +110,7 @@
   {
     "id": "w_013",
     "level": "warmup",
-    "text": "{actor}, weź {target} za obie dłonie i wyznaj jedną rzecz, którą w nim/niej podziwiasz.",
+    "text": "{actor}, weź {go} za obie dłonie i wyznaj jedną rzecz, którą w {nim} podziwiasz.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -119,7 +119,7 @@
   {
     "id": "w_014",
     "level": "warmup",
-    "text": "{actor}, złóż {target} delikatny pocałunek w czoło.",
+    "text": "{actor}, złóż {mu} delikatny pocałunek w czoło.",
     "actorGender": "any",
     "targetGender": "any",
     "pairing": "any",
@@ -129,7 +129,7 @@
   {
     "id": "w_015",
     "level": "warmup",
-    "text": "{actor}, zrób {target} komplement dotyczący jej kobiecości.",
+    "text": "{actor}, zrób {mu} komplement dotyczący {jego} kobiecości.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -138,7 +138,7 @@
   {
     "id": "w_016",
     "level": "warmup",
-    "text": "{actor}, powiedz {target}, co najbardziej kobiecego dostrzegasz w jej spojrzeniu.",
+    "text": "{actor}, powiedz {mu}, co najbardziej kobiecego dostrzegasz w {jego} spojrzeniu.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -147,7 +147,7 @@
   {
     "id": "w_017",
     "level": "warmup",
-    "text": "{actor}, pocałuj {target} w dłoń jak prawdziwą damę.",
+    "text": "{actor}, pocałuj {go} w dłoń jak prawdziwą damę.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -156,7 +156,7 @@
   {
     "id": "w_018",
     "level": "warmup",
-    "text": "{actor}, powiedz {target}, jaki kobiecy drobiazg w niej uwielbiasz.",
+    "text": "{actor}, powiedz {mu}, jaki kobiecy drobiazg w {nim} uwielbiasz.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -165,7 +165,7 @@
   {
     "id": "w_019",
     "level": "warmup",
-    "text": "{actor}, delikatnie popraw {target} kosmyk włosów i powiedz jej coś miłego.",
+    "text": "{actor}, delikatnie popraw {mu} kosmyk włosów i powiedz {mu} coś miłego.",
     "actorGender": "any",
     "targetGender": "female",
     "pairing": "any",
@@ -175,7 +175,7 @@
   {
     "id": "w_020",
     "level": "warmup",
-    "text": "{actor}, powiedz {target}, co najbardziej podoba Ci się w nim jako mężczyźnie.",
+    "text": "{actor}, powiedz {mu}, co najbardziej męskiego Ci się w {nim} podoba.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -184,7 +184,7 @@
   {
     "id": "w_021",
     "level": "warmup",
-    "text": "{actor}, powiedz {target}, co najbardziej męskiego dostrzegasz w jego sylwetce.",
+    "text": "{actor}, powiedz {mu}, co najbardziej męskiego dostrzegasz w {jego} sylwetce.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -193,7 +193,7 @@
   {
     "id": "w_022",
     "level": "warmup",
-    "text": "{actor}, uściśnij męsko dłoń {target} i powiedz, za co go cenisz.",
+    "text": "{actor}, uściśnij męsko {jego} dłoń i powiedz, za co {go} cenisz.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -202,7 +202,7 @@
   {
     "id": "w_023",
     "level": "warmup",
-    "text": "{actor}, powiedz {target}, jaki męski detal w nim Cię ujmuje.",
+    "text": "{actor}, powiedz {mu}, jaki męski detal w {nim} Cię ujmuje.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -211,7 +211,7 @@
   {
     "id": "w_024",
     "level": "warmup",
-    "text": "{actor}, połóż dłoń na ramieniu {target} i powiedz, że czujesz się przy nim bezpiecznie.",
+    "text": "{actor}, połóż dłoń na {jego} ramieniu i powiedz, że czujesz się przy {nim} bezpiecznie.",
     "actorGender": "any",
     "targetGender": "male",
     "pairing": "any",
@@ -221,7 +221,7 @@
   {
     "id": "w_025",
     "level": "warmup",
-    "text": "{actor}, jako kobieta zaproponuj {target} wspólny rytuał na każdą randkę.",
+    "text": "{actor}, zaproponuj {mu} wspólny rytuał na każdą randkę.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -230,7 +230,7 @@
   {
     "id": "w_026",
     "level": "warmup",
-    "text": "{actor}, jako kobieta zdradź {target}, co Cię w nim/niej rozczula.",
+    "text": "{actor}, zdradź {mu}, co Cię w {nim} rozczula.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -239,7 +239,7 @@
   {
     "id": "w_027",
     "level": "warmup",
-    "text": "{actor}, jako kobieta poprowadź {target} w krótkim, lekkim tańcu.",
+    "text": "{actor}, poprowadź {go} w krótkim, lekkim tańcu.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -248,7 +248,7 @@
   {
     "id": "w_028",
     "level": "warmup",
-    "text": "{actor}, jako kobieta wybierz dla {target} czuły gest i go wykonaj.",
+    "text": "{actor}, wybierz dla {niego} czuły gest i go wykonaj.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -257,7 +257,7 @@
   {
     "id": "w_029",
     "level": "warmup",
-    "text": "{actor}, jako kobieta powiedz {target} komplement, jakiego pewnie nikt mu/jej nie mówił.",
+    "text": "{actor}, powiedz {mu} komplement, jakiego pewnie nikt {mu} nie mówił.",
     "actorGender": "female",
     "targetGender": "any",
     "pairing": "any",
@@ -267,7 +267,7 @@
   {
     "id": "w_030",
     "level": "warmup",
-    "text": "{actor}, jako mężczyzna zaplanuj na głos idealny wieczór dla {target}.",
+    "text": "{actor}, zaplanuj na głos idealny wieczór dla {niego}.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -276,7 +276,7 @@
   {
     "id": "w_031",
     "level": "warmup",
-    "text": "{actor}, jako mężczyzna powiedz {target}, czym Cię najbardziej urzeka.",
+    "text": "{actor}, powiedz {mu}, czym Cię najbardziej urzeka.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -285,7 +285,7 @@
   {
     "id": "w_032",
     "level": "warmup",
-    "text": "{actor}, jako mężczyzna otul {target} ramieniem i przytul na 10 sekund.",
+    "text": "{actor}, otul {go} ramieniem i przytul na 10 sekund.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -294,7 +294,7 @@
   {
     "id": "w_033",
     "level": "warmup",
-    "text": "{actor}, jako mężczyzna zaproponuj {target} drobny rytuał tylko dla Was dwojga.",
+    "text": "{actor}, zaproponuj {mu} drobny rytuał tylko dla Was dwojga.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
@@ -303,7 +303,7 @@
   {
     "id": "w_034",
     "level": "warmup",
-    "text": "{actor}, jako mężczyzna spójrz {target} w oczy i powiedz szczery komplement.",
+    "text": "{actor}, spójrz {mu} w oczy i powiedz szczery komplement.",
     "actorGender": "male",
     "targetGender": "any",
     "pairing": "any",
