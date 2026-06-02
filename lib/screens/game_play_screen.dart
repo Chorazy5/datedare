@@ -6,6 +6,7 @@ import '../state/game_controller.dart';
 import '../theme/app_palette.dart';
 import '../widgets/app_background.dart';
 import '../widgets/banner_ad_widget.dart';
+import '../widgets/scroll_safe_column.dart';
 import 'game_end_screen.dart';
 
 /// Rozgrywka: zadanie z podstawionymi imionami, licznik x/10, pasek wyniku
@@ -42,7 +43,9 @@ class GamePlayScreen extends StatelessWidget {
 
               return Padding(
                 padding: const EdgeInsets.all(20),
-                child: Column(
+                child: ScrollSafeColumn(
+                  mainAxisAlignment: MainAxisAlignment.start,
+                  intrinsic: true,
                   children: [
                     _ScoreBar(controller: controller),
                     const SizedBox(height: 12),
@@ -151,11 +154,23 @@ class _ScoreBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final players = controller.players;
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+    // Wrap (nie Row) + ograniczona szerokość etykiety: przy dużej czcionce /
+    // małym ekranie chipy zawijają się zamiast wychodzić poza ekran.
+    return Wrap(
+      alignment: WrapAlignment.center,
+      spacing: 12,
+      runSpacing: 8,
       children: [
         for (final p in players)
-          Chip(label: Text(l10n.scoreLabel(p.name, p.score))),
+          Chip(
+            label: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 180),
+              child: Text(
+                l10n.scoreLabel(p.name, p.score),
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+          ),
       ],
     );
   }

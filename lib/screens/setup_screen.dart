@@ -4,6 +4,7 @@ import '../l10n/app_localizations.dart';
 import '../models/gender.dart';
 import '../models/player.dart';
 import '../widgets/app_background.dart';
+import '../widgets/scroll_safe_column.dart';
 import 'level_select_screen.dart';
 
 /// Setup sekwencyjny: najpierw dane wpisuje Gracz 1, potem (po przekazaniu
@@ -91,8 +92,7 @@ class _HandoffView extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     return Padding(
       padding: const EdgeInsets.all(24),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+      child: ScrollSafeColumn(
         children: [
           Icon(
             Icons.phonelink_ring,

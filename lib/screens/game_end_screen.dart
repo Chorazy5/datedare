@@ -5,6 +5,7 @@ import '../l10n/app_localizations.dart';
 import '../services/interstitial_ad_service.dart';
 import '../state/game_controller.dart';
 import '../widgets/app_background.dart';
+import '../widgets/scroll_safe_column.dart';
 
 /// Koniec gry: zwycięzca lub remis + przypomnienie fantazji przegranego.
 class GameEndScreen extends StatefulWidget {
@@ -53,8 +54,7 @@ class _GameEndScreenState extends State<GameEndScreen> {
         child: SafeArea(
           child: Padding(
             padding: const EdgeInsets.all(24),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
+            child: ScrollSafeColumn(
               children: [
                 Icon(
                   Icons.emoji_events,

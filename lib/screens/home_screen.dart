@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../l10n/app_localizations.dart';
 import '../widgets/app_background.dart';
 import '../widgets/banner_ad_widget.dart';
+import '../widgets/scroll_safe_column.dart';
 import 'settings_screen.dart';
 import 'setup_screen.dart';
 
@@ -29,9 +30,9 @@ class HomeScreen extends StatelessWidget {
         ],
       ),
       body: AppBackground(
-        child: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
+        child: SafeArea(
+          child: ScrollSafeColumn(
+            padding: const EdgeInsets.all(24),
             children: [
               Icon(
                 Icons.favorite,
