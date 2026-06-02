@@ -54,3 +54,6 @@ key.properties
 
 # Robocze notatki (nie do publicznego repo)
 pytania_z_imionami.txt
+
+# Assety wysyłkowe Google Play (generowane lokalnie, nie część buildu)
+/play/
