@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../l10n/app_localizations.dart';
 import '../models/gender.dart';
 import '../models/player.dart';
+import '../widgets/app_background.dart';
 import 'level_select_screen.dart';
 
 /// Setup sekwencyjny: najpierw dane wpisuje Gracz 1, potem (po przekazaniu
@@ -48,25 +49,28 @@ class _SetupScreenState extends State<SetupScreen> {
     final l10n = AppLocalizations.of(context)!;
     return Scaffold(
       appBar: AppBar(title: Text(l10n.setupTitle)),
-      body: SafeArea(
-        child: switch (_step) {
-          _Step.player1 => _PlayerForm(
+      body: AppBackground(
+        child: SafeArea(
+          child: switch (_step) {
+            _Step.player1 => _PlayerForm(
               key: const ValueKey('player1'),
               heading: l10n.player1Heading,
               submitLabel: l10n.continueButton,
               onSubmit: _onPlayer1Done,
+              intro: l10n.setupIntro,
             ),
-          _Step.handoff => _HandoffView(
+            _Step.handoff => _HandoffView(
               previousPlayerName: _player1.name,
               onContinue: _onHandoffDone,
             ),
-          _Step.player2 => _PlayerForm(
+            _Step.player2 => _PlayerForm(
               key: const ValueKey('player2'),
               heading: l10n.player2Heading,
               submitLabel: l10n.startGameButton,
               onSubmit: _onPlayer2Done,
             ),
-        },
+          },
+        ),
       ),
     );
   }
@@ -90,7 +94,11 @@ class _HandoffView extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          const Icon(Icons.phonelink_ring, size: 80, color: Colors.deepPurple),
+          Icon(
+            Icons.phonelink_ring,
+            size: 80,
+            color: Theme.of(context).colorScheme.primary,
+          ),
           const SizedBox(height: 24),
           Text(
             l10n.handoffTitle,
@@ -124,11 +132,16 @@ class _PlayerForm extends StatefulWidget {
   final String submitLabel;
   final ValueChanged<Player> onSubmit;
 
+  /// Opcjonalna nota wstępna (pokazywana tylko Graczowi 1): wyjaśnia, że
+  /// sekretne życzenia mają pozostać wzajemnie nieznane.
+  final String? intro;
+
   const _PlayerForm({
     super.key,
     required this.heading,
     required this.submitLabel,
     required this.onSubmit,
+    this.intro,
   });
 
   @override
@@ -177,6 +190,10 @@ class _PlayerFormState extends State<_PlayerForm> {
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
+        if (widget.intro != null) ...[
+          _IntroNote(text: widget.intro!),
+          const SizedBox(height: 16),
+        ],
         Text(widget.heading, style: Theme.of(context).textTheme.titleLarge),
         const SizedBox(height: 16),
         TextField(
@@ -218,6 +235,44 @@ class _PlayerFormState extends State<_PlayerForm> {
           child: Text(widget.submitLabel),
         ),
       ],
+    );
+  }
+}
+
+/// Nota wstępna na starcie Setupu: sekretne życzenia mają pozostać wzajemnie
+/// tajne. Stylem nawiązuje do innych kart informacyjnych w aplikacji.
+class _IntroNote extends StatelessWidget {
+  final String text;
+
+  const _IntroNote({required this.text});
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: scheme.secondaryContainer,
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(
+            Icons.visibility_off_outlined,
+            color: scheme.onSecondaryContainer,
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Text(
+              text,
+              style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                color: scheme.onSecondaryContainer,
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

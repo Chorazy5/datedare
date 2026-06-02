@@ -14,8 +14,7 @@ void main() {
 
   List<Task> loadFromDisk(Level level) {
     final file = File('assets/content/pl/${level.assetName}.json');
-    expect(file.existsSync(), isTrue,
-        reason: 'Brak pliku ${file.path}');
+    expect(file.existsSync(), isTrue, reason: 'Brak pliku ${file.path}');
     return TaskRepository.parseTasks(file.readAsStringSync());
   }
 
@@ -35,8 +34,11 @@ void main() {
 
       test('wszystkie ID są unikalne', () {
         final ids = pool.map((t) => t.id).toList();
-        expect(ids.toSet().length, ids.length,
-            reason: 'Zduplikowane ID w ${level.name}');
+        expect(
+          ids.toSet().length,
+          ids.length,
+          reason: 'Zduplikowane ID w ${level.name}',
+        );
       });
 
       test('każda konfiguracja płci ma >= 10 zadań/osobę', () {
@@ -48,8 +50,11 @@ void main() {
         };
         configs.forEach((name, cfg) {
           final n = eligibleCount(pool, cfg.$1, cfg.$2);
-          expect(n, greaterThanOrEqualTo(tasksPerPlayer),
-              reason: '$name w ${level.name} ma tylko $n zadań');
+          expect(
+            n,
+            greaterThanOrEqualTo(tasksPerPlayer),
+            reason: '$name w ${level.name} ma tylko $n zadań',
+          );
         });
       });
     });

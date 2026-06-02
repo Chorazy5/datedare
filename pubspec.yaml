@@ -91,3 +91,12 @@ flutter:
   assets:
     - assets/content/pl/
     - assets/icon/
+    - assets/fonts/
+
+  # Bundlowany font (licencja OFL, plik w repo) — zero zależności sieciowej
+  # w runtime. Font zmienny (oś wght); ciężar dobieramy przez `fontWeight`
+  # w TextStyle/TextTheme (patrz lib/theme/app_theme.dart).
+  fonts:
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/Outfit-Variable.ttf

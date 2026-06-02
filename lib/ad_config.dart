@@ -22,8 +22,7 @@ class AdConfig {
       'ca-app-pub-3940256099942544/1033173712';
 
   // --- Produkcyjne ID (konto AdMob: aplikacja DateDare) ---
-  static const String _prodBanner =
-      'ca-app-pub-9193687733307018/5221799443';
+  static const String _prodBanner = 'ca-app-pub-9193687733307018/5221799443';
   static const String _prodInterstitial =
       'ca-app-pub-9193687733307018/1885189664';
 

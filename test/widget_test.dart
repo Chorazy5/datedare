@@ -13,8 +13,9 @@ Future<DateDareApp> _buildApp() async {
 }
 
 void main() {
-  testWidgets('Gate 18+ startuje, gdy brak akceptacji; po wejściu → Home',
-      (tester) async {
+  testWidgets('Gate 18+ startuje, gdy brak akceptacji; po wejściu → Home', (
+    tester,
+  ) async {
     SharedPreferences.setMockInitialValues({});
     final settings = await SettingsService.create();
     await tester.pumpWidget(DateDareApp(settings: settings));
@@ -40,8 +41,9 @@ void main() {
     expect(find.text('Nowa gra'), findsOneWidget);
   });
 
-  testWidgets('Setup jest sekwencyjny: najpierw Gracz 1, potem przekazanie',
-      (tester) async {
+  testWidgets('Setup jest sekwencyjny: najpierw Gracz 1, potem przekazanie', (
+    tester,
+  ) async {
     await tester.pumpWidget(await _buildApp());
     await tester.pumpAndSettle();
 

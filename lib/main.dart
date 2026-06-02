@@ -9,6 +9,7 @@ import 'services/consent_service.dart';
 import 'services/interstitial_ad_service.dart';
 import 'services/settings_service.dart';
 import 'state/game_controller.dart';
+import 'theme/app_theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -38,10 +39,8 @@ class DateDareApp extends StatelessWidget {
       child: Consumer<SettingsService>(
         builder: (context, settings, _) => MaterialApp(
           onGenerateTitle: (context) => AppLocalizations.of(context)!.appTitle,
-          theme: ThemeData(
-            colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-            useMaterial3: true,
-          ),
+          // Zaszyty motyw Dusk (ciemna baza, gradient).
+          theme: AppTheme.build(),
           // Język sterowany przez SettingsService (domyślnie polski).
           locale: settings.locale,
           localizationsDelegates: AppLocalizations.localizationsDelegates,

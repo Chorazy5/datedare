@@ -21,12 +21,12 @@ Task? selectTask({
   required Set<String> usedByActor,
   Random? random,
 }) {
-  final eligible =
-      pool.where((t) => t.matches(actor: actor, target: target)).toList();
+  final eligible = pool
+      .where((t) => t.matches(actor: actor, target: target))
+      .toList();
   if (eligible.isEmpty) return null;
 
-  var candidates =
-      eligible.where((t) => !usedByActor.contains(t.id)).toList();
+  var candidates = eligible.where((t) => !usedByActor.contains(t.id)).toList();
 
   if (candidates.isEmpty) {
     // Łagodny reset: czyścimy z użytych tylko ID należące do bieżącej puli

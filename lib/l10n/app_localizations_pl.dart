@@ -33,6 +33,10 @@ class AppLocalizationsPl extends AppLocalizations {
   String get setupTitle => 'Gracze';
 
   @override
+  String get setupIntro =>
+      'Każde z Was po kolei wpisuje swoje sekretne życzenie — tak, by druga osoba go nie widziała. Zachowajcie je w tajemnicy aż do końca gry. 🤫';
+
+  @override
   String get player1Heading => 'Gracz 1';
 
   @override

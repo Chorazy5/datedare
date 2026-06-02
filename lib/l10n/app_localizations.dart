@@ -146,6 +146,12 @@ abstract class AppLocalizations {
   /// **'Gracze'**
   String get setupTitle;
 
+  /// No description provided for @setupIntro.
+  ///
+  /// In pl, this message translates to:
+  /// **'Każde z Was po kolei wpisuje swoje sekretne życzenie — tak, by druga osoba go nie widziała. Zachowajcie je w tajemnicy aż do końca gry. 🤫'**
+  String get setupIntro;
+
   /// No description provided for @player1Heading.
   ///
   /// In pl, this message translates to:

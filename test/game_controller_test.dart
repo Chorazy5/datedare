@@ -8,22 +8,22 @@ import 'package:datedare/state/game_controller.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 List<Task> _pool(int n) => [
-      for (var i = 0; i < n; i++)
-        Task(
-          id: 't$i',
-          level: Level.warmup,
-          text: 'zadanie $i: {actor} {target}',
-          actorGender: GenderFilter.any,
-          targetGender: GenderFilter.any,
-          pairing: Pairing.any,
-          tags: const [],
-        ),
-    ];
+  for (var i = 0; i < n; i++)
+    Task(
+      id: 't$i',
+      level: Level.warmup,
+      text: 'zadanie $i: {actor} {target}',
+      actorGender: GenderFilter.any,
+      targetGender: GenderFilter.any,
+      pairing: Pairing.any,
+      tags: const [],
+    ),
+];
 
 List<Player> _players() => [
-      Player(name: 'Ala', gender: Gender.female, fantasy: 'f1'),
-      Player(name: 'Bob', gender: Gender.male, fantasy: 'f2'),
-    ];
+  Player(name: 'Ala', gender: Gender.female, fantasy: 'f1'),
+  Player(name: 'Bob', gender: Gender.male, fantasy: 'f2'),
+];
 
 GameController _started({int tasksPerPlayer = 10, int poolSize = 30}) {
   final c = GameController(random: Random(0));

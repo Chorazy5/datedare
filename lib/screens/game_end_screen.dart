@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../l10n/app_localizations.dart';
 import '../services/interstitial_ad_service.dart';
 import '../state/game_controller.dart';
+import '../widgets/app_background.dart';
 
 /// Koniec gry: zwycięzca lub remis + przypomnienie fantazji przegranego.
 class GameEndScreen extends StatefulWidget {
@@ -30,8 +31,9 @@ class _GameEndScreenState extends State<GameEndScreen> {
     final winner = controller.winner;
     final loser = controller.loser;
 
-    final headline =
-        winner == null ? l10n.drawAnnounce : l10n.winnerAnnounce(winner.name);
+    final headline = winner == null
+        ? l10n.drawAnnounce
+        : l10n.winnerAnnounce(winner.name);
     // Przy remisie nie ma przegranego — ujawniamy sekretne życzenia obojga,
     // żeby mogli je spełnić nawzajem. Inaczej przegrany spełnia życzenie zwycięzcy.
     final fantasyLine = (winner == null || loser == null)
@@ -47,50 +49,56 @@ class _GameEndScreenState extends State<GameEndScreen> {
         title: Text(l10n.gameEndTitle),
         automaticallyImplyLeading: false,
       ),
-      body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              const Icon(Icons.emoji_events, size: 80, color: Colors.amber),
-              const SizedBox(height: 16),
-              Text(
-                headline,
-                textAlign: TextAlign.center,
-                style: Theme.of(context).textTheme.headlineMedium,
-              ),
-              const SizedBox(height: 16),
-              for (final p in controller.players)
-                Text(
-                  l10n.scoreLabel(p.name, p.score),
-                  style: Theme.of(context).textTheme.titleMedium,
+      body: AppBackground(
+        child: SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.all(24),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Icon(
+                  Icons.emoji_events,
+                  size: 80,
+                  color: Theme.of(context).colorScheme.secondary,
                 ),
-              const SizedBox(height: 24),
-              Card(
-                color: Theme.of(context).colorScheme.secondaryContainer,
-                child: Padding(
-                  padding: const EdgeInsets.all(16),
-                  child: Text(
-                    fantasyLine,
-                    textAlign: TextAlign.center,
+                const SizedBox(height: 16),
+                Text(
+                  headline,
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.headlineMedium,
+                ),
+                const SizedBox(height: 16),
+                for (final p in controller.players)
+                  Text(
+                    l10n.scoreLabel(p.name, p.score),
                     style: Theme.of(context).textTheme.titleMedium,
                   ),
+                const SizedBox(height: 24),
+                Card(
+                  color: Theme.of(context).colorScheme.secondaryContainer,
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Text(
+                      fantasyLine,
+                      textAlign: TextAlign.center,
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                  ),
                 ),
-              ),
-              const SizedBox(height: 32),
-              FilledButton(
-                onPressed: () {
-                  final navigator = Navigator.of(context);
-                  // Interstitial na koniec partii, a po zamknięciu (lub od
-                  // razu, gdy brak reklamy) powrót do menu — czyścimy stos.
-                  context.read<InterstitialAdService>().showThenNavigate(
-                        () => navigator.popUntil((route) => route.isFirst),
-                      );
-                },
-                child: Text(l10n.backHomeButton),
-              ),
-            ],
+                const SizedBox(height: 32),
+                FilledButton(
+                  onPressed: () {
+                    final navigator = Navigator.of(context);
+                    // Interstitial na koniec partii, a po zamknięciu (lub od
+                    // razu, gdy brak reklamy) powrót do menu — czyścimy stos.
+                    context.read<InterstitialAdService>().showThenNavigate(
+                      () => navigator.popUntil((route) => route.isFirst),
+                    );
+                  },
+                  child: Text(l10n.backHomeButton),
+                ),
+              ],
+            ),
           ),
         ),
       ),

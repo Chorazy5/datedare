@@ -33,6 +33,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get setupTitle => 'Players';
 
   @override
+  String get setupIntro =>
+      'Each of you enters your secret wish in turn — so the other can\'t see it. Keep them secret until the end of the game. 🤫';
+
+  @override
   String get player1Heading => 'Player 1';
 
   @override

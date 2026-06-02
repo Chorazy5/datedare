@@ -42,8 +42,11 @@ void main() {
         expect(t, isNotNull);
         // Symulacja kontrolera: po wyborze oznaczamy jako użyte.
         used.add(t!.id);
-        expect(seen.contains(t.id), isFalse,
-            reason: 'ID ${t.id} powtórzone przed wyczerpaniem puli');
+        expect(
+          seen.contains(t.id),
+          isFalse,
+          reason: 'ID ${t.id} powtórzone przed wyczerpaniem puli',
+        );
         seen.add(t.id);
       }
       expect(seen, {'a', 'b', 'c'});

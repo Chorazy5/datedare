@@ -11,7 +11,7 @@ class TaskRepository {
   final String language;
 
   TaskRepository({AssetBundle? bundle, this.language = 'pl'})
-      : bundle = bundle ?? rootBundle;
+    : bundle = bundle ?? rootBundle;
 
   /// Język awaryjny, gdy treść w [language] nie istnieje.
   static const String fallbackLanguage = 'pl';

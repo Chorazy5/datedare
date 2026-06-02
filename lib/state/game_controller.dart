@@ -127,9 +127,7 @@ class GameController extends ChangeNotifier {
   Player? get winner {
     if (_players.length != 2) return null;
     if (_players[0].score == _players[1].score) return null;
-    return _players[0].score > _players[1].score
-        ? _players[0]
-        : _players[1];
+    return _players[0].score > _players[1].score ? _players[0] : _players[1];
   }
 
   /// Przegrany (niższy wynik) lub `null` przy remisie — do przypomnienia fantazji.

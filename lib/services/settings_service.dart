@@ -18,10 +18,8 @@ class SettingsService extends ChangeNotifier {
   bool _adultAccepted;
 
   SettingsService(this._prefs)
-      : _locale = Locale(
-          _prefs.getString(_kLanguage) ?? defaultLanguage,
-        ),
-        _adultAccepted = _prefs.getBool(_kAdultAccepted) ?? false;
+    : _locale = Locale(_prefs.getString(_kLanguage) ?? defaultLanguage),
+      _adultAccepted = _prefs.getBool(_kAdultAccepted) ?? false;
 
   /// Tworzy serwis na bazie domyślnych SharedPreferences.
   static Future<SettingsService> create() async {
