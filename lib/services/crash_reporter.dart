@@ -20,7 +20,7 @@ class CrashReporter {
   static const _supportEmail = 'chorazewicz.mateusz@gmail.com';
 
   /// Wersja aplikacji (zsynchronizuj z `pubspec.yaml` przy wydaniu).
-  static const _appVersion = '1.0.0+3';
+  static const _appVersion = '1.0.1+4';
 
   /// Zapisuje wpis o błędzie. Best-effort — NIGDY nie rzuca wyjątku.
   static Future<void> record(

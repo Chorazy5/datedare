@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../l10n/app_localizations.dart';
-import '../services/crash_reporter.dart';
 import '../widgets/app_background.dart';
 import '../widgets/banner_ad_widget.dart';
 import '../widgets/scroll_safe_column.dart';
@@ -23,27 +22,8 @@ class _HomeScreenState extends State<HomeScreen> {
     super.initState();
     // Po wejściu na ekran startowy: jeśli zapisano wcześniejszy błąd, zaproponuj
     // wysłanie raportu (nieblokująco).
-    WidgetsBinding.instance.addPostFrameCallback((_) => _maybePromptReport());
-  }
-
-  Future<void> _maybePromptReport() async {
-    if (!await CrashReporter.hasReport() || !mounted) return;
-    final l10n = AppLocalizations.of(context);
-    final messenger = ScaffoldMessenger.of(context);
-    final navigator = Navigator.of(context);
-    messenger.showSnackBar(
-      SnackBar(
-        content: Text(
-          l10n?.diagPreviousError ?? 'Wykryto wcześniejszy błąd aplikacji.',
-        ),
-        duration: const Duration(seconds: 8),
-        action: SnackBarAction(
-          label: l10n?.diagShow ?? 'Pokaż',
-          onPressed: () => navigator.push(
-            MaterialPageRoute(builder: (_) => const DiagnosticsScreen()),
-          ),
-        ),
-      ),
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => maybePromptCrashReport(context),
     );
   }
 

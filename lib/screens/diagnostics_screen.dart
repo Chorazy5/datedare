@@ -4,6 +4,30 @@ import '../l10n/app_localizations.dart';
 import '../services/crash_reporter.dart';
 import '../widgets/app_background.dart';
 
+/// Jeśli zapisano wcześniejszy błąd, pokazuje nieblokujący SnackBar z akcją
+/// otwarcia [DiagnosticsScreen]. Wołane z pierwszych ekranów po starcie
+/// (age gate, home), by log dało się wysłać nawet po crashu na starcie.
+Future<void> maybePromptCrashReport(BuildContext context) async {
+  if (!await CrashReporter.hasReport() || !context.mounted) return;
+  final l10n = AppLocalizations.of(context);
+  final messenger = ScaffoldMessenger.of(context);
+  final navigator = Navigator.of(context);
+  messenger.showSnackBar(
+    SnackBar(
+      content: Text(
+        l10n?.diagPreviousError ?? 'Wykryto wcześniejszy błąd aplikacji.',
+      ),
+      duration: const Duration(seconds: 8),
+      action: SnackBarAction(
+        label: l10n?.diagShow ?? 'Pokaż',
+        onPressed: () => navigator.push(
+          MaterialPageRoute(builder: (_) => const DiagnosticsScreen()),
+        ),
+      ),
+    ),
+  );
+}
+
 /// Ekran diagnostyczny: pokazuje zapisane raporty błędów i pozwala je wysłać
 /// e-mailem lub skopiować. Pełni rolę „siatki bezpieczeństwa" na starcie, więc
 /// teksty mają twardy fallback po polsku — działa nawet, gdy lokalizacja
