@@ -397,6 +397,84 @@ abstract class AppLocalizations {
   /// In pl, this message translates to:
   /// **'Nie udało się otworzyć polityki prywatności.'**
   String get privacyPolicyOpenError;
+
+  /// No description provided for @diagTitle.
+  ///
+  /// In pl, this message translates to:
+  /// **'Diagnostyka'**
+  String get diagTitle;
+
+  /// No description provided for @diagnosticsEntryLabel.
+  ///
+  /// In pl, this message translates to:
+  /// **'Wyślij logi diagnostyczne'**
+  String get diagnosticsEntryLabel;
+
+  /// No description provided for @diagDescription.
+  ///
+  /// In pl, this message translates to:
+  /// **'Jeśli aplikacja działała niestabilnie, wyślij poniższy raport — pomoże znaleźć przyczynę.'**
+  String get diagDescription;
+
+  /// No description provided for @diagStartupFailure.
+  ///
+  /// In pl, this message translates to:
+  /// **'Nie udało się uruchomić aplikacji. Wyślij raport, aby pomóc znaleźć przyczynę.'**
+  String get diagStartupFailure;
+
+  /// No description provided for @diagEmpty.
+  ///
+  /// In pl, this message translates to:
+  /// **'Brak zapisanych błędów.'**
+  String get diagEmpty;
+
+  /// No description provided for @diagSendEmail.
+  ///
+  /// In pl, this message translates to:
+  /// **'Wyślij na e-mail'**
+  String get diagSendEmail;
+
+  /// No description provided for @diagCopy.
+  ///
+  /// In pl, this message translates to:
+  /// **'Kopiuj'**
+  String get diagCopy;
+
+  /// No description provided for @diagClear.
+  ///
+  /// In pl, this message translates to:
+  /// **'Wyczyść'**
+  String get diagClear;
+
+  /// No description provided for @diagRetry.
+  ///
+  /// In pl, this message translates to:
+  /// **'Spróbuj ponownie'**
+  String get diagRetry;
+
+  /// No description provided for @diagCopied.
+  ///
+  /// In pl, this message translates to:
+  /// **'Skopiowano do schowka.'**
+  String get diagCopied;
+
+  /// No description provided for @diagEmailError.
+  ///
+  /// In pl, this message translates to:
+  /// **'Nie udało się otworzyć klienta poczty.'**
+  String get diagEmailError;
+
+  /// No description provided for @diagPreviousError.
+  ///
+  /// In pl, this message translates to:
+  /// **'Wykryto wcześniejszy błąd aplikacji.'**
+  String get diagPreviousError;
+
+  /// No description provided for @diagShow.
+  ///
+  /// In pl, this message translates to:
+  /// **'Pokaż'**
+  String get diagShow;
 }
 
 class _AppLocalizationsDelegate

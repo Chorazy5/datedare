@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Wymagane przez AdMob/UMP (zgoda, reklamy) i url_launcher. W release
+         manifesty z src/debug i src/profile NIE są scalane, więc deklarujemy
+         jawnie tutaj, by build sklepowy miał dostęp do sieci. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="DateDare"
         android:name="${applicationName}"

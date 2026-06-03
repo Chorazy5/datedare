@@ -175,4 +175,45 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyPolicyOpenError => 'Could not open the privacy policy.';
+
+  @override
+  String get diagTitle => 'Diagnostics';
+
+  @override
+  String get diagnosticsEntryLabel => 'Send diagnostic logs';
+
+  @override
+  String get diagDescription =>
+      'If the app was unstable, send the report below — it helps find the cause.';
+
+  @override
+  String get diagStartupFailure =>
+      'The app failed to start. Send the report to help find the cause.';
+
+  @override
+  String get diagEmpty => 'No saved errors.';
+
+  @override
+  String get diagSendEmail => 'Send via email';
+
+  @override
+  String get diagCopy => 'Copy';
+
+  @override
+  String get diagClear => 'Clear';
+
+  @override
+  String get diagRetry => 'Try again';
+
+  @override
+  String get diagCopied => 'Copied to clipboard.';
+
+  @override
+  String get diagEmailError => 'Could not open the email client.';
+
+  @override
+  String get diagPreviousError => 'A previous app error was detected.';
+
+  @override
+  String get diagShow => 'Show';
 }

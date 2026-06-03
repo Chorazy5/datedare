@@ -97,5 +97,19 @@
   "ageGateExit": "Exit",
   "privacyPolicyLabel": "Privacy policy",
   "privacyPolicySectionLabel": "About",
-  "privacyPolicyOpenError": "Could not open the privacy policy."
+  "privacyPolicyOpenError": "Could not open the privacy policy.",
+
+  "diagTitle": "Diagnostics",
+  "diagnosticsEntryLabel": "Send diagnostic logs",
+  "diagDescription": "If the app was unstable, send the report below — it helps find the cause.",
+  "diagStartupFailure": "The app failed to start. Send the report to help find the cause.",
+  "diagEmpty": "No saved errors.",
+  "diagSendEmail": "Send via email",
+  "diagCopy": "Copy",
+  "diagClear": "Clear",
+  "diagRetry": "Try again",
+  "diagCopied": "Copied to clipboard.",
+  "diagEmailError": "Could not open the email client.",
+  "diagPreviousError": "A previous app error was detected.",
+  "diagShow": "Show"
 }

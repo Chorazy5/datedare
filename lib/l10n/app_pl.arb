@@ -97,5 +97,19 @@
   "ageGateExit": "Wyjdź",
   "privacyPolicyLabel": "Polityka prywatności",
   "privacyPolicySectionLabel": "Informacje",
-  "privacyPolicyOpenError": "Nie udało się otworzyć polityki prywatności."
+  "privacyPolicyOpenError": "Nie udało się otworzyć polityki prywatności.",
+
+  "diagTitle": "Diagnostyka",
+  "diagnosticsEntryLabel": "Wyślij logi diagnostyczne",
+  "diagDescription": "Jeśli aplikacja działała niestabilnie, wyślij poniższy raport — pomoże znaleźć przyczynę.",
+  "diagStartupFailure": "Nie udało się uruchomić aplikacji. Wyślij raport, aby pomóc znaleźć przyczynę.",
+  "diagEmpty": "Brak zapisanych błędów.",
+  "diagSendEmail": "Wyślij na e-mail",
+  "diagCopy": "Kopiuj",
+  "diagClear": "Wyczyść",
+  "diagRetry": "Spróbuj ponownie",
+  "diagCopied": "Skopiowano do schowka.",
+  "diagEmailError": "Nie udało się otworzyć klienta poczty.",
+  "diagPreviousError": "Wykryto wcześniejszy błąd aplikacji.",
+  "diagShow": "Pokaż"
 }

@@ -176,4 +176,45 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get privacyPolicyOpenError =>
       'Nie udało się otworzyć polityki prywatności.';
+
+  @override
+  String get diagTitle => 'Diagnostyka';
+
+  @override
+  String get diagnosticsEntryLabel => 'Wyślij logi diagnostyczne';
+
+  @override
+  String get diagDescription =>
+      'Jeśli aplikacja działała niestabilnie, wyślij poniższy raport — pomoże znaleźć przyczynę.';
+
+  @override
+  String get diagStartupFailure =>
+      'Nie udało się uruchomić aplikacji. Wyślij raport, aby pomóc znaleźć przyczynę.';
+
+  @override
+  String get diagEmpty => 'Brak zapisanych błędów.';
+
+  @override
+  String get diagSendEmail => 'Wyślij na e-mail';
+
+  @override
+  String get diagCopy => 'Kopiuj';
+
+  @override
+  String get diagClear => 'Wyczyść';
+
+  @override
+  String get diagRetry => 'Spróbuj ponownie';
+
+  @override
+  String get diagCopied => 'Skopiowano do schowka.';
+
+  @override
+  String get diagEmailError => 'Nie udało się otworzyć klienta poczty.';
+
+  @override
+  String get diagPreviousError => 'Wykryto wcześniejszy błąd aplikacji.';
+
+  @override
+  String get diagShow => 'Pokaż';
 }

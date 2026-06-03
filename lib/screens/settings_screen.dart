@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../l10n/app_localizations.dart';
 import '../services/external_links.dart';
 import '../services/settings_service.dart';
+import 'diagnostics_screen.dart';
 
 /// Ustawienia: minimalny przełącznik języka PL/EN (utrwalany w prefs).
 class SettingsScreen extends StatelessWidget {
@@ -60,6 +61,22 @@ class SettingsScreen extends StatelessWidget {
               title: Text(l10n.privacyPolicyLabel),
               trailing: const Icon(Icons.open_in_new),
               onTap: () => openPrivacyPolicy(context),
+            ),
+            const Divider(),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+              child: Text(
+                l10n.diagTitle,
+                style: Theme.of(context).textTheme.titleMedium,
+              ),
+            ),
+            ListTile(
+              leading: const Icon(Icons.bug_report_outlined),
+              title: Text(l10n.diagnosticsEntryLabel),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => const DiagnosticsScreen()),
+              ),
             ),
           ],
         ),
