@@ -13,15 +13,15 @@ class TaskRepository {
   TaskRepository({AssetBundle? bundle, this.language = 'pl'})
     : bundle = bundle ?? rootBundle;
 
-  /// Język awaryjny, gdy treść w [language] nie istnieje.
-  static const String fallbackLanguage = 'pl';
+  /// Język awaryjny, gdy treść w [language] nie istnieje (domyślnie angielski).
+  static const String fallbackLanguage = 'en';
 
   String _assetPath(String lang, Level level) =>
       'assets/content/$lang/${level.assetName}.json';
 
   /// Ładuje wszystkie zadania danego poziomu. Gdy treść w wybranym języku
-  /// nie istnieje, wraca do [fallbackLanguage] (PL) — dzięki czemu UI w EN
-  /// nadal działa, mimo że tłumaczenia treści jeszcze nie ma.
+  /// nie istnieje, wraca do [fallbackLanguage] (EN) — zabezpieczenie na wypadek
+  /// braku pliku dla danego języka.
   Future<List<Task>> loadLevel(Level level) async {
     try {
       return parseTasks(await bundle.loadString(_assetPath(language, level)));

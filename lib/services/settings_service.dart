@@ -9,8 +9,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 class SettingsService extends ChangeNotifier {
   static const _kLanguage = 'language_code';
 
-  /// Domyślny język aplikacji, gdy nic nie zapisano.
-  static const defaultLanguage = 'pl';
+  /// Języki z pełnym wsparciem (UI + treść zadań). Spójne z
+  /// `AppLocalizations.supportedLocales`.
+  static const supportedLanguages = {'pl', 'en'};
+
+  /// Język awaryjny, gdy język systemu nie jest wspierany — angielski jako
+  /// domyślny dla całej publiczności nie-polskiej.
+  static const defaultLanguage = 'en';
 
   final SharedPreferences _prefs;
   Locale _locale;
@@ -18,8 +23,31 @@ class SettingsService extends ChangeNotifier {
   // uruchomieniu aplikacji (treści dla dorosłych).
   bool _adultAccepted = false;
 
-  SettingsService(this._prefs)
-    : _locale = Locale(_prefs.getString(_kLanguage) ?? defaultLanguage);
+  /// [systemLanguageCode] pozwala wstrzyknąć język systemu w testach; w
+  /// produkcji domyślnie bierzemy go z `PlatformDispatcher`.
+  SettingsService(this._prefs, {String? systemLanguageCode})
+    : _locale = Locale(
+        _resolveInitialLanguage(
+          _prefs,
+          systemLanguageCode ?? PlatformDispatcher.instance.locale.languageCode,
+        ),
+      );
+
+  /// Ustala język startowy: ręczny wybór zapisany w prefs ma priorytet; w jego
+  /// braku bierzemy język systemu, jeśli jest wspierany, a inaczej
+  /// [defaultLanguage] (angielski). Auto-wykrytego języka NIE zapisujemy —
+  /// dopiero [setLanguage] utrwala wybór, więc do tego czasu appka podąża za
+  /// ustawieniami systemu.
+  static String _resolveInitialLanguage(
+    SharedPreferences prefs,
+    String systemLanguageCode,
+  ) {
+    final saved = prefs.getString(_kLanguage);
+    if (saved != null && supportedLanguages.contains(saved)) return saved;
+    return supportedLanguages.contains(systemLanguageCode)
+        ? systemLanguageCode
+        : defaultLanguage;
+  }
 
   /// Tworzy serwis na bazie domyślnych SharedPreferences.
   static Future<SettingsService> create() async {

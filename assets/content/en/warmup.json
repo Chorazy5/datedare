@@ -1,0 +1,312 @@
+[
+  {
+    "id": "w_001",
+    "level": "warmup",
+    "text": "{actor}, look deep into {target}'s eyes for 30 seconds without laughing.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["eye_contact", "soft"]
+  },
+  {
+    "id": "w_002",
+    "level": "warmup",
+    "text": "{actor}, give {target} the best compliment that comes to your mind.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  },
+  {
+    "id": "w_003",
+    "level": "warmup",
+    "text": "{actor}, tell {target} about the moment they made the best first impression on you.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["story", "soft"]
+  },
+  {
+    "id": "w_004",
+    "level": "warmup",
+    "text": "{actor}, gently stroke {target}'s hand and say what you like about it.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "soft"]
+  },
+  {
+    "id": "w_005",
+    "level": "warmup",
+    "text": "{actor}, mimic {target}'s facial expression until you both burst out laughing.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["fun", "soft"]
+  },
+  {
+    "id": "w_006",
+    "level": "warmup",
+    "text": "{actor}, sing {target} a snippet of a song that reminds you of them.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["fun", "soft"]
+  },
+  {
+    "id": "w_007",
+    "level": "warmup",
+    "text": "{actor}, describe {target} in three words and explain why.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["verbal", "soft"]
+  },
+  {
+    "id": "w_008",
+    "level": "warmup",
+    "text": "{actor}, take {target} by the hand and lead them in a short dance with no music.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["dance", "soft"]
+  },
+  {
+    "id": "w_009",
+    "level": "warmup",
+    "text": "{actor}, whisper into {target}'s ear something about them that makes you laugh.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["whisper", "soft"]
+  },
+  {
+    "id": "w_010",
+    "level": "warmup",
+    "text": "{actor}, hug {target} until one of you lets go first.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["hug", "soft"]
+  },
+  {
+    "id": "w_011",
+    "level": "warmup",
+    "text": "{actor}, imitate {target}'s laugh.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["fun", "soft"]
+  },
+  {
+    "id": "w_012",
+    "level": "warmup",
+    "text": "{actor}, remind {target} of your favorite shared memory.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["story", "soft"]
+  },
+  {
+    "id": "w_013",
+    "level": "warmup",
+    "text": "{actor}, take both of {target}'s hands and confess one thing you admire about them.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["verbal", "soft"]
+  },
+  {
+    "id": "w_014",
+    "level": "warmup",
+    "text": "{actor}, give {target} a gentle kiss on the forehead.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "soft"]
+  },
+
+  {
+    "id": "w_015",
+    "level": "warmup",
+    "text": "{actor}, give {target} a compliment about their femininity.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  },
+  {
+    "id": "w_016",
+    "level": "warmup",
+    "text": "{actor}, tell {target} what you find most feminine in their gaze.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  },
+  {
+    "id": "w_017",
+    "level": "warmup",
+    "text": "{actor}, kiss {target}'s hand like a true lady.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["kiss", "soft"]
+  },
+  {
+    "id": "w_018",
+    "level": "warmup",
+    "text": "{actor}, tell {target} which little feminine detail about them you adore.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  },
+  {
+    "id": "w_019",
+    "level": "warmup",
+    "text": "{actor}, gently fix a strand of {target}'s hair and say something sweet to them.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["touch", "soft"]
+  },
+
+  {
+    "id": "w_020",
+    "level": "warmup",
+    "text": "{actor}, tell {target} what you find most masculine about them.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  },
+  {
+    "id": "w_021",
+    "level": "warmup",
+    "text": "{actor}, tell {target} what you find most masculine about their physique.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  },
+  {
+    "id": "w_022",
+    "level": "warmup",
+    "text": "{actor}, give {target} a firm, manly handshake and say what you value them for.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["touch", "soft"]
+  },
+  {
+    "id": "w_023",
+    "level": "warmup",
+    "text": "{actor}, tell {target} which masculine detail about them wins you over.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  },
+  {
+    "id": "w_024",
+    "level": "warmup",
+    "text": "{actor}, put your hand on {target}'s shoulder and say you feel safe with them.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["touch", "soft"]
+  },
+
+  {
+    "id": "w_025",
+    "level": "warmup",
+    "text": "{actor}, suggest to {target} a little ritual for every date you two share.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["verbal", "soft"]
+  },
+  {
+    "id": "w_026",
+    "level": "warmup",
+    "text": "{actor}, reveal to {target} what about them melts your heart.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["verbal", "soft"]
+  },
+  {
+    "id": "w_027",
+    "level": "warmup",
+    "text": "{actor}, lead {target} in a short, light dance.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["dance", "soft"]
+  },
+  {
+    "id": "w_028",
+    "level": "warmup",
+    "text": "{actor}, pick a tender gesture for {target} and do it.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "soft"]
+  },
+  {
+    "id": "w_029",
+    "level": "warmup",
+    "text": "{actor}, give {target} a compliment no one has probably ever given them.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  },
+
+  {
+    "id": "w_030",
+    "level": "warmup",
+    "text": "{actor}, plan out loud the perfect evening for {target}.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["verbal", "soft"]
+  },
+  {
+    "id": "w_031",
+    "level": "warmup",
+    "text": "{actor}, tell {target} what enchants you about them the most.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["verbal", "soft"]
+  },
+  {
+    "id": "w_032",
+    "level": "warmup",
+    "text": "{actor}, wrap your arm around {target} and hold them for 10 seconds.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["hug", "soft"]
+  },
+  {
+    "id": "w_033",
+    "level": "warmup",
+    "text": "{actor}, suggest to {target} a small ritual just for the two of you.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["verbal", "soft"]
+  },
+  {
+    "id": "w_034",
+    "level": "warmup",
+    "text": "{actor}, look {target} in the eyes and give a sincere compliment.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["compliment", "soft"]
+  }
+]

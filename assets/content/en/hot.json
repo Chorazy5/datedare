@@ -1,0 +1,614 @@
+[
+  {
+    "id": "h_001",
+    "level": "hot",
+    "text": "{actor}, kiss {target}'s neck and whisper something sweet.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_002",
+    "level": "hot",
+    "text": "{actor}, describe to {target} your favorite fantasy about an evening together.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["fantasy", "verbal"]
+  },
+  {
+    "id": "h_003",
+    "level": "hot",
+    "text": "{actor}, kiss {target} on the spot they point to.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_004",
+    "level": "hot",
+    "text": "{actor}, run your hand down {target}'s back and describe how it feels.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "intimate"]
+  },
+  {
+    "id": "h_005",
+    "level": "hot",
+    "text": "{actor}, whisper into {target}'s ear the boldest thing on your mind today.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["whisper", "verbal"]
+  },
+  {
+    "id": "h_006",
+    "level": "hot",
+    "text": "{actor}, sit on {target}'s lap and look into their eyes for a minute.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "intimate"]
+  },
+  {
+    "id": "h_007",
+    "level": "hot",
+    "text": "{actor}, give {target} a sensual neck massage for a minute.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["massage", "intimate"]
+  },
+  {
+    "id": "h_008",
+    "level": "hot",
+    "text": "{actor}, blindfold {target} and gently graze their shoulders for a minute.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "intimate"]
+  },
+  {
+    "id": "h_009",
+    "level": "hot",
+    "text": "{actor}, tell {target} about the first time you felt desire for them.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["story", "verbal"]
+  },
+  {
+    "id": "h_010",
+    "level": "hot",
+    "text": "{actor}, dance slow and close with {target}, cheek to cheek.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["dance", "intimate"]
+  },
+  {
+    "id": "h_011",
+    "level": "hot",
+    "text": "{actor}, gently trace {target}'s lips with your finger before you kiss them.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "kiss"]
+  },
+  {
+    "id": "h_012",
+    "level": "hot",
+    "text": "{actor}, plant a series of soft kisses along {target}'s jawline.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_013",
+    "level": "hot",
+    "text": "{actor}, bite your lip lightly while looking into {target}'s eyes, then kiss them.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_014",
+    "level": "hot",
+    "text": "{actor}, whisper to {target} where you'd most want to be kissed right now.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["whisper", "verbal"]
+  },
+  {
+    "id": "h_015",
+    "level": "hot",
+    "text": "{actor}, tell {target} which part of her body you find the most feminine.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["verbal", "intimate"]
+  },
+  {
+    "id": "h_016",
+    "level": "hot",
+    "text": "{actor}, kiss {target}'s bare, feminine neck.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_017",
+    "level": "hot",
+    "text": "{actor}, tell {target} what about her feminine curves affects you the most.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["verbal", "intimate"]
+  },
+  {
+    "id": "h_018",
+    "level": "hot",
+    "text": "{actor}, brush your lips over {target}'s feminine collarbone.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_019",
+    "level": "hot",
+    "text": "{actor}, whisper to {target} how much her femininity turns you on.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["whisper", "intimate"]
+  },
+  {
+    "id": "h_020",
+    "level": "hot",
+    "text": "{actor}, tell {target} what about his masculine figure affects you the most.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["verbal", "intimate"]
+  },
+  {
+    "id": "h_021",
+    "level": "hot",
+    "text": "{actor}, run your hand over {target}'s masculine chest and describe how it feels.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["touch", "intimate"]
+  },
+  {
+    "id": "h_022",
+    "level": "hot",
+    "text": "{actor}, tell {target} what about his masculinity attracts you the most.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["verbal", "intimate"]
+  },
+  {
+    "id": "h_023",
+    "level": "hot",
+    "text": "{actor}, kiss {target}'s masculine neck just below the ear.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_024",
+    "level": "hot",
+    "text": "{actor}, whisper to {target} how much his masculinity turns you on.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["whisper", "intimate"]
+  },
+  {
+    "id": "h_025",
+    "level": "hot",
+    "text": "{actor}, lead {target} in a slow, sensual dance.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["dance", "intimate"]
+  },
+  {
+    "id": "h_026",
+    "level": "hot",
+    "text": "{actor}, sit on {target}'s lap and move slowly for 20 seconds.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "intimate"]
+  },
+  {
+    "id": "h_027",
+    "level": "hot",
+    "text": "{actor}, whisper your boldest craving to {target}.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["whisper", "verbal"]
+  },
+  {
+    "id": "h_028",
+    "level": "hot",
+    "text": "{actor}, guide {target}'s hands to where you want to feel a gentle touch.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "intimate"]
+  },
+  {
+    "id": "h_029",
+    "level": "hot",
+    "text": "{actor}, kiss {target} exactly the way you like it most.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_030",
+    "level": "hot",
+    "text": "{actor}, pull {target} close and kiss them with confidence.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_031",
+    "level": "hot",
+    "text": "{actor}, pull {target} close by the hips and hold them there for a moment.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "intimate"]
+  },
+  {
+    "id": "h_032",
+    "level": "hot",
+    "text": "{actor}, whisper into {target}'s ear what you'd like to do tonight.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["whisper", "verbal"]
+  },
+  {
+    "id": "h_033",
+    "level": "hot",
+    "text": "{actor}, gently lift {target}'s chin and kiss them firmly.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "intimate"]
+  },
+  {
+    "id": "h_034",
+    "level": "hot",
+    "text": "{actor}, lead {target} in a sensual, close dance.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["dance", "intimate"]
+  },
+  {
+    "id": "h_035",
+    "level": "hot",
+    "text": "{actor}, take off one piece of clothing of {target}'s choosing.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["undress", "bold"]
+  },
+  {
+    "id": "h_036",
+    "level": "hot",
+    "text": "{actor}, give {target} a one-minute massage wherever they point.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_037",
+    "level": "hot",
+    "text": "{actor}, kiss {target} passionately for 20 seconds.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "bold"]
+  },
+  {
+    "id": "h_038",
+    "level": "hot",
+    "text": "{actor}, whisper your most secret fantasy into {target}'s ear — no holding back.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["fantasy", "verbal", "bold"]
+  },
+  {
+    "id": "h_039",
+    "level": "hot",
+    "text": "{actor}, sit on {target}'s lap and move to their rhythm for 20 seconds.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_040",
+    "level": "hot",
+    "text": "{actor}, run your lips along {target}'s collarbone.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "bold"]
+  },
+  {
+    "id": "h_041",
+    "level": "hot",
+    "text": "{actor}, let {target} take off one piece of your clothing of their choice.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["undress", "bold"]
+  },
+  {
+    "id": "h_042",
+    "level": "hot",
+    "text": "{actor}, tell {target} what you'd most love to do with them if the lights went out.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["fantasy", "verbal", "bold"]
+  },
+  {
+    "id": "h_043",
+    "level": "hot",
+    "text": "{actor}, blindfold {target} and guide their hands over your body for 30 seconds.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_044",
+    "level": "hot",
+    "text": "{actor}, kiss {target} slowly, moving down from the neck to the collarbone.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "bold"]
+  },
+  {
+    "id": "h_045",
+    "level": "hot",
+    "text": "{actor}, run your fingertips along {target}'s spine until they shiver.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_046",
+    "level": "hot",
+    "text": "{actor}, whisper to {target} where you most want to feel their touch right now.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["whisper", "verbal", "bold"]
+  },
+  {
+    "id": "h_047",
+    "level": "hot",
+    "text": "{actor}, give a long, lazy kiss wherever {target} points — above the waist.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["kiss", "bold"]
+  },
+  {
+    "id": "h_048",
+    "level": "hot",
+    "text": "{actor}, describe to {target} in detail your dream passionate evening for two.",
+    "actorGender": "any",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["fantasy", "verbal", "bold"]
+  },
+  {
+    "id": "h_049",
+    "level": "hot",
+    "text": "{actor}, slowly kiss {target} on a feminine spot she points to herself.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["kiss", "bold"]
+  },
+  {
+    "id": "h_050",
+    "level": "hot",
+    "text": "{actor}, tell {target} what you'd do with her feminine body if the lights went out.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["fantasy", "verbal", "bold"]
+  },
+  {
+    "id": "h_051",
+    "level": "hot",
+    "text": "{actor}, brush your lips along the feminine line of {target}'s neck and shoulder.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["kiss", "bold"]
+  },
+  {
+    "id": "h_052",
+    "level": "hot",
+    "text": "{actor}, gently run your hand along {target}'s feminine hips.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_053",
+    "level": "hot",
+    "text": "{actor}, whisper to {target} which feminine part of her body tempts you the most tonight.",
+    "actorGender": "any",
+    "targetGender": "female",
+    "pairing": "any",
+    "tags": ["whisper", "verbal", "bold"]
+  },
+  {
+    "id": "h_054",
+    "level": "hot",
+    "text": "{actor}, run your hand over {target}'s masculine chest and describe how it feels.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_055",
+    "level": "hot",
+    "text": "{actor}, tell {target} what you'd do with his masculine body once the lights are off.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["fantasy", "verbal", "bold"]
+  },
+  {
+    "id": "h_056",
+    "level": "hot",
+    "text": "{actor}, run your hand down {target}'s masculine back to the line of his hips.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_057",
+    "level": "hot",
+    "text": "{actor}, kiss {target}'s masculine neck and move your lips as low as he'll let you.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["kiss", "bold"]
+  },
+  {
+    "id": "h_058",
+    "level": "hot",
+    "text": "{actor}, whisper to {target} which masculine part of his body tempts you the most tonight.",
+    "actorGender": "any",
+    "targetGender": "male",
+    "pairing": "any",
+    "tags": ["whisper", "verbal", "bold"]
+  },
+  {
+    "id": "h_059",
+    "level": "hot",
+    "text": "{actor}, take the lead and show {target} how to turn you on.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["bold", "verbal"]
+  },
+  {
+    "id": "h_060",
+    "level": "hot",
+    "text": "{actor}, straddle {target}'s lap and move your hips slowly.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_061",
+    "level": "hot",
+    "text": "{actor}, guide {target}'s hands over your body wherever you want them.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_062",
+    "level": "hot",
+    "text": "{actor}, whisper to {target} the boldest thing you dream about.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["whisper", "verbal", "bold"]
+  },
+  {
+    "id": "h_063",
+    "level": "hot",
+    "text": "{actor}, slowly take off one piece of clothing while looking into {target}'s eyes.",
+    "actorGender": "female",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["undress", "bold"]
+  },
+  {
+    "id": "h_064",
+    "level": "hot",
+    "text": "{actor}, lift {target} up and carry them to another spot in the room.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["bold", "touch"]
+  },
+  {
+    "id": "h_065",
+    "level": "hot",
+    "text": "{actor}, pull {target} in by the hips and hold them right against you.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_066",
+    "level": "hot",
+    "text": "{actor}, sit {target} on your lap and hold them tight.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["touch", "bold"]
+  },
+  {
+    "id": "h_067",
+    "level": "hot",
+    "text": "{actor}, whisper to {target} what you want to do with them tonight — no holding back.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["whisper", "verbal", "bold"]
+  },
+  {
+    "id": "h_068",
+    "level": "hot",
+    "text": "{actor}, take off your shirt and let {target} run their hand over your skin.",
+    "actorGender": "male",
+    "targetGender": "any",
+    "pairing": "any",
+    "tags": ["undress", "bold"]
+  }
+]

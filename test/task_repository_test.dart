@@ -35,13 +35,13 @@ void main() {
   ''';
 
   test(
-    'loadLevel wraca do PL, gdy treść w wybranym języku nie istnieje',
+    'loadLevel wraca do EN, gdy treść w wybranym języku nie istnieje',
     () async {
-      // Tylko polska treść jest dostępna.
+      // Tylko angielska treść jest dostępna; żądamy polskiej.
       final bundle = _FakeBundle({
-        'assets/content/pl/warmup.json': oneTaskJson,
+        'assets/content/en/warmup.json': oneTaskJson,
       });
-      final repo = TaskRepository(bundle: bundle, language: 'en');
+      final repo = TaskRepository(bundle: bundle, language: 'pl');
 
       final tasks = await repo.loadLevel(Level.warmup);
 
@@ -50,7 +50,7 @@ void main() {
     },
   );
 
-  test('loadLevel rzuca, gdy brak nawet polskiej treści', () async {
+  test('loadLevel rzuca, gdy brak treści w żadnym języku', () async {
     final repo = TaskRepository(bundle: _FakeBundle({}), language: 'pl');
     expect(() => repo.loadLevel(Level.warmup), throwsA(isA<Exception>()));
   });

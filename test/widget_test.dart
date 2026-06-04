@@ -5,7 +5,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<DateDareApp> _buildApp() async {
-  SharedPreferences.setMockInitialValues({});
+  // Wymuszamy PL (zapisany wybór ma priorytet nad wykrywaniem systemu), by
+  // asercje na polskich tekstach były deterministyczne niezależnie od hosta.
+  SharedPreferences.setMockInitialValues({'language_code': 'pl'});
   final settings = await SettingsService.create();
   return DateDareApp(settings: settings);
 }
@@ -23,7 +25,7 @@ void main() {
   testWidgets('Gate 18+ startuje, gdy brak akceptacji; po wejściu → Home', (
     tester,
   ) async {
-    SharedPreferences.setMockInitialValues({});
+    SharedPreferences.setMockInitialValues({'language_code': 'pl'});
     final settings = await SettingsService.create();
     await tester.pumpWidget(DateDareApp(settings: settings));
     await tester.pumpAndSettle();

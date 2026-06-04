@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../l10n/app_localizations.dart';
 import '../models/game_level.dart';
 import '../models/player.dart';
+import '../services/settings_service.dart';
 import '../services/task_repository.dart';
 import '../state/game_controller.dart';
 import '../theme/app_palette.dart';
@@ -27,7 +28,13 @@ class LevelSelectScreen extends StatefulWidget {
 class _LevelSelectScreenState extends State<LevelSelectScreen> {
   bool _loading = false;
 
-  TaskRepository get _repo => widget.repository ?? TaskRepository();
+  // Język treści podąża za językiem UI (SettingsService). Wstrzyknięte repo
+  // (testy) ma priorytet.
+  TaskRepository get _repo =>
+      widget.repository ??
+      TaskRepository(
+        language: context.read<SettingsService>().locale.languageCode,
+      );
 
   Future<void> _start(Level level) async {
     setState(() => _loading = true);
