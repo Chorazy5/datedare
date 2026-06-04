@@ -58,6 +58,15 @@ android {
             } else {
                 signingConfigs.getByName("debug")
             }
+            // WYŁĄCZONA minifikacja R8. Z włączonym R8 (pełny tryb) bez reguł
+            // keep był wycinany generowany androidx.work.impl.WorkDatabase_Impl
+            // (Room), co wywalało aplikację przy starcie procesu: GMS Ads
+            // inicjalizuje WorkManagera przez androidx.startup zanim ruszy UI
+            // Fluttera -> "Failed to create an instance of WorkDatabase".
+            // Apka jest mała i nie potrzebuje shrinkingu, więc najpewniejsza
+            // naprawa to po prostu nie minifikować.
+            isMinifyEnabled = false
+            isShrinkResources = false
         }
     }
 }
